@@ -1,0 +1,70 @@
+date,intern_id,assigned_state,kpi
+2018-04-10,I01,New York,12
+2018-04-10,I04,Texas,14
+2018-04-10,I05,California,21
+2018-04-10,I05,California,17
+2018-04-10,I06,Maryland,28
+2018-04-10,I08,Maryland,17
+2018-04-10,I09,Texas,50
+2018-04-10,I13,New York,32
+2018-04-10,I14,Maryland,39
+2018-04-10,I18,New York,15
+2018-04-10,I18,New York,31
+2018-04-10,I20,Colorado,5
+2018-04-10,I24,Maryland,37
+2018-04-10,I26,New York,5
+2018-04-10,I27,Utah,1
+2018-04-17,I08,Maryland,2
+2018-04-17,I11,North Carolina,4
+2018-04-17,I12,Texas,14
+2018-04-17,I17,Utah,5
+2018-04-17,I18,New York,5
+2018-04-17,I21,Maryland,31
+2018-04-17,I23,California,6
+2018-04-17,I24,Maryland,3
+2018-04-17,I27,Utah,14
+2018-04-24,I04,Texas,8
+2018-04-24,I05,California,9
+2018-04-24,I05,California,4
+2018-04-24,I05,California,22
+2018-04-24,I07,Texas,5
+2018-04-24,I17,Utah,4
+2018-04-24,I21,Maryland,4
+2018-04-24,I24,Maryland,18
+2018-04-24,I24,Maryland,5
+2018-04-24,I28,North Carolina,34
+2018-04-29,I12,Texas,26
+2018-04-29,I14,Maryland,8
+2018-04-29,I18,New York,32
+2018-04-29,I25,Colorado,12
+2018-04-30,I06,Maryland,8
+2018-04-30,I08,Maryland,18
+2018-04-30,I16,Utah,18
+2018-04-30,I27,Utah,11
+2018-05-01,I01,New York,7
+2018-05-01,I27,Utah,26
+2018-05-02,I18,New York,22
+2018-05-03,I27,Utah,18
+2018-05-05,I04,Texas,4
+2018-05-05,I05,California,4
+2018-05-05,I18,New York,20
+2018-05-10,I02,Mississippi,22
+2018-05-10,I04,Texas,4
+2018-05-10,I08,Maryland,18
+2018-05-10,I17,Utah,6
+2018-05-10,I18,New York,13
+2018-05-10,I23,California,8
+2018-05-10,I23,California,55
+2018-05-16,I10,Texas,61
+2018-05-16,I18,New York,12
+2018-05-19,I20,Colorado,35
+2018-05-21,I07,Texas,5
+2018-05-21,I10,Texas,25
+2018-05-21,I12,Texas,8
+2018-05-21,I22,North Carolina,36
+2018-05-21,I25,Colorado,11
+2018-05-29,I04,Texas,12
+2018-05-29,I09,Texas,55
+2018-05-29,I20,Colorado,19
+2018-05-29,I22,North Carolina,34
+2018-05-29,I26,New York,5

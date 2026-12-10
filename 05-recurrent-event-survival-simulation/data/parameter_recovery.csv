@@ -1,0 +1,9 @@
+"model","term","planted_HR","recovered_HR","ci_low","ci_high","planted_in_ci"
+"PWP total time","afro_hisp",1.5,1.74,1.28,2.36,TRUE
+"PWP total time","lep",1.3,1.66,1.29,2.13,TRUE
+"PWP total time","high_risk_zip",1.4,1.53,1.16,2.01,TRUE
+"PWP total time","bp",1,0.99,0.98,1.01,TRUE
+"PWP gap time","afro_hisp",1.5,1.77,1.36,2.31,TRUE
+"PWP gap time","lep",1.3,1.69,1.32,2.17,FALSE
+"PWP gap time","high_risk_zip",1.4,1.56,1.19,2.04,TRUE
+"PWP gap time","bp",1,1,0.98,1.01,TRUE

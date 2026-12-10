@@ -1,0 +1,14 @@
+# Python projects (01 to 04). Project 05 is R: see its README.
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+statsmodels>=0.14
+scikit-learn>=1.4
+scipy>=1.11
+lightgbm>=4.0
+sqlglot>=20.0
+jupyter
+nbformat
+nbconvert
+ipykernel

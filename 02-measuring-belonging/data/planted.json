@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "bonding": {
+      "Day school alum": 74,
+      "Supplementary school": 64,
+      "No formal Jewish education": 52,
+      "Jew by choice": 50
+    },
+    "bridging": {
+      "Day school alum": 55,
+      "Supplementary school": 60,
+      "No formal Jewish education": 64,
+      "Jew by choice": 66
+    }
+  },
+  "trend_per_month": {
+    "bonding": 0.15,
+    "bridging": 0.1
+  },
+  "heritage_bonding_shift": {
+    "Ashkenazi": 0,
+    "Sephardi/Mizrahi": -6,
+    "Mixed/Other": -8
+  },
+  "event_effect": {
+    "bonding": {
+      "Day school alum": 6,
+      "Supplementary school": 5,
+      "No formal Jewish education": 2,
+      "Jew by choice": 1
+    },
+    "bridging": {
+      "Day school alum": -10,
+      "Supplementary school": -7,
+      "No formal Jewish education": -4,
+      "Jew by choice": -3
+    }
+  },
+  "event_month": 12
+}

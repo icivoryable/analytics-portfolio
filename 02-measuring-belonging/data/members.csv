@@ -1,0 +1,2401 @@
+member_id,site,segment,heritage
+1,Site K,Supplementary school,Ashkenazi
+2,Site C,Supplementary school,Ashkenazi
+3,Site A,Jew by choice,Ashkenazi
+4,Site H,No formal Jewish education,Ashkenazi
+5,Site E,Day school alum,Ashkenazi
+6,Site F,No formal Jewish education,Ashkenazi
+7,Site A,Day school alum,Ashkenazi
+8,Site E,No formal Jewish education,Ashkenazi
+9,Site H,Day school alum,Ashkenazi
+10,Site E,No formal Jewish education,Ashkenazi
+11,Site J,Jew by choice,Ashkenazi
+12,Site J,Jew by choice,Mixed/Other
+13,Site I,Supplementary school,Ashkenazi
+14,Site K,Day school alum,Mixed/Other
+15,Site I,Day school alum,Ashkenazi
+16,Site C,Day school alum,Sephardi/Mizrahi
+17,Site K,Day school alum,Ashkenazi
+18,Site H,Day school alum,Mixed/Other
+19,Site B,Jew by choice,Ashkenazi
+20,Site D,Day school alum,Ashkenazi
+21,Site B,Day school alum,Ashkenazi
+22,Site L,No formal Jewish education,Sephardi/Mizrahi
+23,Site I,No formal Jewish education,Sephardi/Mizrahi
+24,Site L,Day school alum,Mixed/Other
+25,Site D,Supplementary school,Sephardi/Mizrahi
+26,Site H,Supplementary school,Mixed/Other
+27,Site H,No formal Jewish education,Ashkenazi
+28,Site J,Day school alum,Ashkenazi
+29,Site B,No formal Jewish education,Ashkenazi
+30,Site G,Day school alum,Sephardi/Mizrahi
+31,Site H,Supplementary school,Ashkenazi
+32,Site J,Jew by choice,Ashkenazi
+33,Site H,Day school alum,Ashkenazi
+34,Site F,No formal Jewish education,Sephardi/Mizrahi
+35,Site F,Supplementary school,Ashkenazi
+36,Site E,Day school alum,Ashkenazi
+37,Site B,Supplementary school,Ashkenazi
+38,Site D,Day school alum,Ashkenazi
+39,Site B,Supplementary school,Ashkenazi
+40,Site C,Supplementary school,Sephardi/Mizrahi
+41,Site K,No formal Jewish education,Ashkenazi
+42,Site G,No formal Jewish education,Ashkenazi
+43,Site B,Jew by choice,Ashkenazi
+44,Site F,Supplementary school,Ashkenazi
+45,Site D,Jew by choice,Ashkenazi
+46,Site H,Jew by choice,Sephardi/Mizrahi
+47,Site J,Supplementary school,Ashkenazi
+48,Site A,Day school alum,Ashkenazi
+49,Site F,Supplementary school,Mixed/Other
+50,Site F,No formal Jewish education,Mixed/Other
+51,Site L,Supplementary school,Ashkenazi
+52,Site E,Day school alum,Sephardi/Mizrahi
+53,Site B,No formal Jewish education,Ashkenazi
+54,Site C,No formal Jewish education,Sephardi/Mizrahi
+55,Site F,Day school alum,Ashkenazi
+56,Site H,No formal Jewish education,Sephardi/Mizrahi
+57,Site D,Supplementary school,Ashkenazi
+58,Site F,Supplementary school,Ashkenazi
+59,Site H,Supplementary school,Ashkenazi
+60,Site D,Supplementary school,Sephardi/Mizrahi
+61,Site L,Jew by choice,Ashkenazi
+62,Site C,No formal Jewish education,Ashkenazi
+63,Site L,Day school alum,Ashkenazi
+64,Site K,Supplementary school,Ashkenazi
+65,Site L,Day school alum,Ashkenazi
+66,Site J,Supplementary school,Ashkenazi
+67,Site G,No formal Jewish education,Ashkenazi
+68,Site H,Supplementary school,Mixed/Other
+69,Site C,No formal Jewish education,Ashkenazi
+70,Site E,Day school alum,Ashkenazi
+71,Site F,Supplementary school,Ashkenazi
+72,Site L,Day school alum,Ashkenazi
+73,Site J,Day school alum,Ashkenazi
+74,Site G,Supplementary school,Mixed/Other
+75,Site H,Jew by choice,Sephardi/Mizrahi
+76,Site F,No formal Jewish education,Ashkenazi
+77,Site F,Day school alum,Sephardi/Mizrahi
+78,Site K,Day school alum,Ashkenazi
+79,Site A,Day school alum,Ashkenazi
+80,Site D,No formal Jewish education,Ashkenazi
+81,Site E,Jew by choice,Sephardi/Mizrahi
+82,Site I,No formal Jewish education,Ashkenazi
+83,Site E,No formal Jewish education,Sephardi/Mizrahi
+84,Site D,Supplementary school,Sephardi/Mizrahi
+85,Site A,No formal Jewish education,Mixed/Other
+86,Site D,Supplementary school,Ashkenazi
+87,Site B,No formal Jewish education,Ashkenazi
+88,Site I,Day school alum,Ashkenazi
+89,Site F,No formal Jewish education,Ashkenazi
+90,Site C,Day school alum,Ashkenazi
+91,Site G,Day school alum,Sephardi/Mizrahi
+92,Site F,Day school alum,Ashkenazi
+93,Site F,Supplementary school,Ashkenazi
+94,Site G,Day school alum,Ashkenazi
+95,Site H,Supplementary school,Ashkenazi
+96,Site C,No formal Jewish education,Mixed/Other
+97,Site B,Day school alum,Ashkenazi
+98,Site I,No formal Jewish education,Ashkenazi
+99,Site L,No formal Jewish education,Mixed/Other
+100,Site G,Jew by choice,Mixed/Other
+101,Site F,No formal Jewish education,Ashkenazi
+102,Site H,Jew by choice,Ashkenazi
+103,Site A,Jew by choice,Ashkenazi
+104,Site E,Jew by choice,Mixed/Other
+105,Site E,Jew by choice,Ashkenazi
+106,Site F,Jew by choice,Ashkenazi
+107,Site I,Supplementary school,Ashkenazi
+108,Site F,Day school alum,Ashkenazi
+109,Site K,Jew by choice,Ashkenazi
+110,Site F,Day school alum,Ashkenazi
+111,Site A,No formal Jewish education,Mixed/Other
+112,Site I,Jew by choice,Ashkenazi
+113,Site J,Supplementary school,Ashkenazi
+114,Site G,Day school alum,Sephardi/Mizrahi
+115,Site L,No formal Jewish education,Ashkenazi
+116,Site E,No formal Jewish education,Ashkenazi
+117,Site J,Day school alum,Ashkenazi
+118,Site A,No formal Jewish education,Ashkenazi
+119,Site A,No formal Jewish education,Sephardi/Mizrahi
+120,Site J,Jew by choice,Sephardi/Mizrahi
+121,Site K,Supplementary school,Ashkenazi
+122,Site G,Jew by choice,Ashkenazi
+123,Site J,Day school alum,Sephardi/Mizrahi
+124,Site D,No formal Jewish education,Ashkenazi
+125,Site I,Jew by choice,Ashkenazi
+126,Site F,Supplementary school,Mixed/Other
+127,Site D,Day school alum,Ashkenazi
+128,Site B,Jew by choice,Sephardi/Mizrahi
+129,Site C,Supplementary school,Ashkenazi
+130,Site K,Day school alum,Ashkenazi
+131,Site F,Jew by choice,Ashkenazi
+132,Site L,No formal Jewish education,Sephardi/Mizrahi
+133,Site E,Jew by choice,Ashkenazi
+134,Site A,No formal Jewish education,Sephardi/Mizrahi
+135,Site D,Day school alum,Ashkenazi
+136,Site E,Supplementary school,Ashkenazi
+137,Site I,Supplementary school,Ashkenazi
+138,Site I,Supplementary school,Mixed/Other
+139,Site I,Day school alum,Ashkenazi
+140,Site D,Day school alum,Sephardi/Mizrahi
+141,Site E,Day school alum,Ashkenazi
+142,Site G,Day school alum,Ashkenazi
+143,Site H,Supplementary school,Sephardi/Mizrahi
+144,Site E,Supplementary school,Ashkenazi
+145,Site C,No formal Jewish education,Ashkenazi
+146,Site J,Supplementary school,Ashkenazi
+147,Site G,Supplementary school,Mixed/Other
+148,Site L,Day school alum,Mixed/Other
+149,Site L,Day school alum,Ashkenazi
+150,Site K,Day school alum,Ashkenazi
+151,Site L,Day school alum,Ashkenazi
+152,Site H,Day school alum,Sephardi/Mizrahi
+153,Site D,Supplementary school,Ashkenazi
+154,Site B,Day school alum,Sephardi/Mizrahi
+155,Site B,Day school alum,Sephardi/Mizrahi
+156,Site L,No formal Jewish education,Ashkenazi
+157,Site D,Supplementary school,Ashkenazi
+158,Site A,Supplementary school,Ashkenazi
+159,Site A,No formal Jewish education,Ashkenazi
+160,Site D,No formal Jewish education,Ashkenazi
+161,Site L,No formal Jewish education,Mixed/Other
+162,Site D,Supplementary school,Sephardi/Mizrahi
+163,Site B,Day school alum,Mixed/Other
+164,Site I,No formal Jewish education,Ashkenazi
+165,Site A,Supplementary school,Ashkenazi
+166,Site F,Jew by choice,Ashkenazi
+167,Site B,Day school alum,Ashkenazi
+168,Site B,Day school alum,Sephardi/Mizrahi
+169,Site E,Jew by choice,Ashkenazi
+170,Site A,Day school alum,Ashkenazi
+171,Site K,Jew by choice,Sephardi/Mizrahi
+172,Site H,No formal Jewish education,Ashkenazi
+173,Site L,Day school alum,Sephardi/Mizrahi
+174,Site F,Supplementary school,Mixed/Other
+175,Site G,Supplementary school,Ashkenazi
+176,Site H,No formal Jewish education,Ashkenazi
+177,Site F,No formal Jewish education,Sephardi/Mizrahi
+178,Site G,No formal Jewish education,Ashkenazi
+179,Site G,Day school alum,Ashkenazi
+180,Site K,Day school alum,Ashkenazi
+181,Site D,Supplementary school,Mixed/Other
+182,Site L,No formal Jewish education,Ashkenazi
+183,Site C,Jew by choice,Ashkenazi
+184,Site C,Day school alum,Ashkenazi
+185,Site D,Supplementary school,Mixed/Other
+186,Site L,Jew by choice,Ashkenazi
+187,Site C,Day school alum,Ashkenazi
+188,Site J,No formal Jewish education,Ashkenazi
+189,Site G,Jew by choice,Ashkenazi
+190,Site H,Supplementary school,Ashkenazi
+191,Site A,Day school alum,Ashkenazi
+192,Site H,No formal Jewish education,Ashkenazi
+193,Site A,Day school alum,Ashkenazi
+194,Site G,Day school alum,Ashkenazi
+195,Site J,Jew by choice,Ashkenazi
+196,Site L,No formal Jewish education,Sephardi/Mizrahi
+197,Site L,Day school alum,Ashkenazi
+198,Site C,No formal Jewish education,Ashkenazi
+199,Site J,Supplementary school,Sephardi/Mizrahi
+200,Site H,No formal Jewish education,Ashkenazi
+201,Site I,No formal Jewish education,Sephardi/Mizrahi
+202,Site J,No formal Jewish education,Ashkenazi
+203,Site F,No formal Jewish education,Sephardi/Mizrahi
+204,Site B,Day school alum,Ashkenazi
+205,Site J,Supplementary school,Ashkenazi
+206,Site H,Day school alum,Ashkenazi
+207,Site B,Day school alum,Sephardi/Mizrahi
+208,Site E,Day school alum,Ashkenazi
+209,Site B,Supplementary school,Ashkenazi
+210,Site J,Day school alum,Sephardi/Mizrahi
+211,Site E,Day school alum,Ashkenazi
+212,Site A,No formal Jewish education,Sephardi/Mizrahi
+213,Site D,Day school alum,Ashkenazi
+214,Site H,Supplementary school,Mixed/Other
+215,Site H,No formal Jewish education,Ashkenazi
+216,Site K,Day school alum,Sephardi/Mizrahi
+217,Site E,Supplementary school,Ashkenazi
+218,Site H,Supplementary school,Ashkenazi
+219,Site L,No formal Jewish education,Sephardi/Mizrahi
+220,Site D,Day school alum,Ashkenazi
+221,Site A,Day school alum,Ashkenazi
+222,Site H,Supplementary school,Ashkenazi
+223,Site H,No formal Jewish education,Ashkenazi
+224,Site E,No formal Jewish education,Ashkenazi
+225,Site G,Supplementary school,Ashkenazi
+226,Site I,Jew by choice,Ashkenazi
+227,Site J,No formal Jewish education,Ashkenazi
+228,Site B,Jew by choice,Sephardi/Mizrahi
+229,Site F,No formal Jewish education,Ashkenazi
+230,Site D,Jew by choice,Ashkenazi
+231,Site E,Day school alum,Sephardi/Mizrahi
+232,Site A,Jew by choice,Ashkenazi
+233,Site F,No formal Jewish education,Sephardi/Mizrahi
+234,Site B,Day school alum,Ashkenazi
+235,Site L,Day school alum,Ashkenazi
+236,Site G,Day school alum,Ashkenazi
+237,Site F,Supplementary school,Ashkenazi
+238,Site C,Day school alum,Ashkenazi
+239,Site L,Supplementary school,Ashkenazi
+240,Site G,Day school alum,Ashkenazi
+241,Site L,Day school alum,Ashkenazi
+242,Site H,Day school alum,Ashkenazi
+243,Site L,Day school alum,Sephardi/Mizrahi
+244,Site K,Jew by choice,Ashkenazi
+245,Site I,No formal Jewish education,Ashkenazi
+246,Site E,Supplementary school,Mixed/Other
+247,Site J,Jew by choice,Ashkenazi
+248,Site D,Supplementary school,Ashkenazi
+249,Site K,Jew by choice,Ashkenazi
+250,Site D,No formal Jewish education,Ashkenazi
+251,Site A,Supplementary school,Ashkenazi
+252,Site B,No formal Jewish education,Ashkenazi
+253,Site F,Supplementary school,Mixed/Other
+254,Site H,Day school alum,Mixed/Other
+255,Site D,Day school alum,Ashkenazi
+256,Site J,Jew by choice,Ashkenazi
+257,Site D,Supplementary school,Ashkenazi
+258,Site F,No formal Jewish education,Ashkenazi
+259,Site E,Supplementary school,Mixed/Other
+260,Site G,Day school alum,Mixed/Other
+261,Site C,Supplementary school,Sephardi/Mizrahi
+262,Site L,Day school alum,Ashkenazi
+263,Site L,No formal Jewish education,Ashkenazi
+264,Site I,Supplementary school,Ashkenazi
+265,Site G,No formal Jewish education,Sephardi/Mizrahi
+266,Site I,Day school alum,Ashkenazi
+267,Site F,Day school alum,Sephardi/Mizrahi
+268,Site K,Day school alum,Ashkenazi
+269,Site A,Jew by choice,Sephardi/Mizrahi
+270,Site C,Day school alum,Ashkenazi
+271,Site F,Supplementary school,Ashkenazi
+272,Site H,Supplementary school,Ashkenazi
+273,Site I,Day school alum,Ashkenazi
+274,Site I,Day school alum,Ashkenazi
+275,Site L,Supplementary school,Ashkenazi
+276,Site K,Supplementary school,Ashkenazi
+277,Site K,Jew by choice,Sephardi/Mizrahi
+278,Site E,No formal Jewish education,Ashkenazi
+279,Site I,No formal Jewish education,Ashkenazi
+280,Site I,Day school alum,Ashkenazi
+281,Site H,Supplementary school,Ashkenazi
+282,Site H,Day school alum,Ashkenazi
+283,Site G,No formal Jewish education,Ashkenazi
+284,Site E,Day school alum,Sephardi/Mizrahi
+285,Site B,Supplementary school,Sephardi/Mizrahi
+286,Site B,Day school alum,Sephardi/Mizrahi
+287,Site A,Day school alum,Ashkenazi
+288,Site E,Jew by choice,Sephardi/Mizrahi
+289,Site E,Supplementary school,Mixed/Other
+290,Site L,Supplementary school,Ashkenazi
+291,Site C,No formal Jewish education,Ashkenazi
+292,Site C,Supplementary school,Ashkenazi
+293,Site A,No formal Jewish education,Ashkenazi
+294,Site B,No formal Jewish education,Sephardi/Mizrahi
+295,Site H,Day school alum,Sephardi/Mizrahi
+296,Site E,Supplementary school,Mixed/Other
+297,Site H,Day school alum,Mixed/Other
+298,Site B,Supplementary school,Ashkenazi
+299,Site J,Supplementary school,Ashkenazi
+300,Site D,No formal Jewish education,Ashkenazi
+301,Site A,Day school alum,Ashkenazi
+302,Site K,Supplementary school,Mixed/Other
+303,Site E,Supplementary school,Mixed/Other
+304,Site D,No formal Jewish education,Ashkenazi
+305,Site A,No formal Jewish education,Ashkenazi
+306,Site H,Day school alum,Mixed/Other
+307,Site D,No formal Jewish education,Ashkenazi
+308,Site C,Day school alum,Ashkenazi
+309,Site I,No formal Jewish education,Ashkenazi
+310,Site I,Day school alum,Mixed/Other
+311,Site B,Day school alum,Ashkenazi
+312,Site B,Jew by choice,Ashkenazi
+313,Site C,No formal Jewish education,Ashkenazi
+314,Site J,Supplementary school,Ashkenazi
+315,Site D,Day school alum,Sephardi/Mizrahi
+316,Site F,Day school alum,Sephardi/Mizrahi
+317,Site B,Day school alum,Ashkenazi
+318,Site C,Supplementary school,Ashkenazi
+319,Site H,Day school alum,Ashkenazi
+320,Site J,Day school alum,Ashkenazi
+321,Site K,Day school alum,Ashkenazi
+322,Site G,Day school alum,Sephardi/Mizrahi
+323,Site D,No formal Jewish education,Ashkenazi
+324,Site F,No formal Jewish education,Ashkenazi
+325,Site B,No formal Jewish education,Ashkenazi
+326,Site C,No formal Jewish education,Ashkenazi
+327,Site F,Day school alum,Ashkenazi
+328,Site J,No formal Jewish education,Ashkenazi
+329,Site D,Jew by choice,Ashkenazi
+330,Site E,Jew by choice,Ashkenazi
+331,Site A,Supplementary school,Ashkenazi
+332,Site A,Jew by choice,Mixed/Other
+333,Site G,No formal Jewish education,Mixed/Other
+334,Site L,Day school alum,Ashkenazi
+335,Site G,Supplementary school,Ashkenazi
+336,Site A,Day school alum,Ashkenazi
+337,Site G,Day school alum,Ashkenazi
+338,Site B,Supplementary school,Ashkenazi
+339,Site I,Supplementary school,Ashkenazi
+340,Site F,Day school alum,Ashkenazi
+341,Site E,Day school alum,Ashkenazi
+342,Site C,Supplementary school,Ashkenazi
+343,Site C,Day school alum,Sephardi/Mizrahi
+344,Site E,No formal Jewish education,Ashkenazi
+345,Site F,Day school alum,Sephardi/Mizrahi
+346,Site G,Supplementary school,Ashkenazi
+347,Site I,No formal Jewish education,Ashkenazi
+348,Site L,Jew by choice,Ashkenazi
+349,Site A,Day school alum,Ashkenazi
+350,Site L,Day school alum,Sephardi/Mizrahi
+351,Site G,Day school alum,Ashkenazi
+352,Site A,Supplementary school,Ashkenazi
+353,Site K,Day school alum,Ashkenazi
+354,Site K,No formal Jewish education,Mixed/Other
+355,Site D,Supplementary school,Sephardi/Mizrahi
+356,Site C,Day school alum,Ashkenazi
+357,Site D,Day school alum,Sephardi/Mizrahi
+358,Site J,Day school alum,Sephardi/Mizrahi
+359,Site L,No formal Jewish education,Ashkenazi
+360,Site D,Day school alum,Ashkenazi
+361,Site F,Day school alum,Ashkenazi
+362,Site I,Supplementary school,Sephardi/Mizrahi
+363,Site C,Day school alum,Ashkenazi
+364,Site I,No formal Jewish education,Ashkenazi
+365,Site C,Day school alum,Ashkenazi
+366,Site K,Supplementary school,Ashkenazi
+367,Site B,Supplementary school,Mixed/Other
+368,Site L,Day school alum,Ashkenazi
+369,Site I,No formal Jewish education,Ashkenazi
+370,Site D,Day school alum,Ashkenazi
+371,Site J,No formal Jewish education,Ashkenazi
+372,Site H,Jew by choice,Ashkenazi
+373,Site F,Day school alum,Ashkenazi
+374,Site I,Supplementary school,Mixed/Other
+375,Site I,No formal Jewish education,Ashkenazi
+376,Site A,Day school alum,Ashkenazi
+377,Site C,Supplementary school,Ashkenazi
+378,Site H,Day school alum,Ashkenazi
+379,Site E,Day school alum,Sephardi/Mizrahi
+380,Site D,Day school alum,Ashkenazi
+381,Site G,No formal Jewish education,Ashkenazi
+382,Site B,Supplementary school,Ashkenazi
+383,Site L,No formal Jewish education,Ashkenazi
+384,Site G,No formal Jewish education,Ashkenazi
+385,Site A,Jew by choice,Ashkenazi
+386,Site F,Day school alum,Ashkenazi
+387,Site I,Supplementary school,Ashkenazi
+388,Site G,Day school alum,Sephardi/Mizrahi
+389,Site G,Day school alum,Ashkenazi
+390,Site H,No formal Jewish education,Ashkenazi
+391,Site A,Supplementary school,Ashkenazi
+392,Site F,Supplementary school,Ashkenazi
+393,Site E,Day school alum,Ashkenazi
+394,Site K,No formal Jewish education,Ashkenazi
+395,Site H,No formal Jewish education,Ashkenazi
+396,Site C,No formal Jewish education,Ashkenazi
+397,Site K,No formal Jewish education,Ashkenazi
+398,Site D,Day school alum,Ashkenazi
+399,Site L,Day school alum,Ashkenazi
+400,Site E,Supplementary school,Ashkenazi
+401,Site K,No formal Jewish education,Sephardi/Mizrahi
+402,Site J,Day school alum,Ashkenazi
+403,Site I,Day school alum,Mixed/Other
+404,Site H,Jew by choice,Ashkenazi
+405,Site A,Day school alum,Sephardi/Mizrahi
+406,Site C,No formal Jewish education,Mixed/Other
+407,Site K,Supplementary school,Ashkenazi
+408,Site I,No formal Jewish education,Ashkenazi
+409,Site F,Day school alum,Ashkenazi
+410,Site J,No formal Jewish education,Ashkenazi
+411,Site H,Jew by choice,Sephardi/Mizrahi
+412,Site J,No formal Jewish education,Sephardi/Mizrahi
+413,Site G,Supplementary school,Mixed/Other
+414,Site A,Jew by choice,Ashkenazi
+415,Site E,No formal Jewish education,Ashkenazi
+416,Site C,No formal Jewish education,Ashkenazi
+417,Site K,Day school alum,Ashkenazi
+418,Site K,No formal Jewish education,Ashkenazi
+419,Site C,Jew by choice,Ashkenazi
+420,Site K,Supplementary school,Ashkenazi
+421,Site D,Supplementary school,Ashkenazi
+422,Site C,Jew by choice,Ashkenazi
+423,Site D,Day school alum,Ashkenazi
+424,Site G,Day school alum,Sephardi/Mizrahi
+425,Site C,Jew by choice,Mixed/Other
+426,Site D,Supplementary school,Ashkenazi
+427,Site I,Day school alum,Sephardi/Mizrahi
+428,Site E,Supplementary school,Mixed/Other
+429,Site I,Jew by choice,Ashkenazi
+430,Site A,Jew by choice,Ashkenazi
+431,Site B,Day school alum,Ashkenazi
+432,Site D,Day school alum,Ashkenazi
+433,Site E,Day school alum,Ashkenazi
+434,Site D,Day school alum,Ashkenazi
+435,Site E,Day school alum,Ashkenazi
+436,Site L,Day school alum,Ashkenazi
+437,Site F,No formal Jewish education,Ashkenazi
+438,Site H,Supplementary school,Sephardi/Mizrahi
+439,Site J,Day school alum,Ashkenazi
+440,Site C,No formal Jewish education,Ashkenazi
+441,Site B,Supplementary school,Ashkenazi
+442,Site F,Day school alum,Ashkenazi
+443,Site H,Supplementary school,Ashkenazi
+444,Site F,Day school alum,Ashkenazi
+445,Site B,Day school alum,Ashkenazi
+446,Site H,No formal Jewish education,Ashkenazi
+447,Site L,Day school alum,Sephardi/Mizrahi
+448,Site G,Supplementary school,Mixed/Other
+449,Site K,Supplementary school,Ashkenazi
+450,Site F,Jew by choice,Sephardi/Mizrahi
+451,Site E,Day school alum,Ashkenazi
+452,Site D,Jew by choice,Ashkenazi
+453,Site G,No formal Jewish education,Ashkenazi
+454,Site G,Jew by choice,Ashkenazi
+455,Site B,Day school alum,Mixed/Other
+456,Site L,Day school alum,Ashkenazi
+457,Site B,Day school alum,Ashkenazi
+458,Site G,Jew by choice,Ashkenazi
+459,Site D,Day school alum,Ashkenazi
+460,Site K,Day school alum,Sephardi/Mizrahi
+461,Site H,Supplementary school,Ashkenazi
+462,Site A,Jew by choice,Sephardi/Mizrahi
+463,Site A,Supplementary school,Ashkenazi
+464,Site C,Day school alum,Ashkenazi
+465,Site J,Day school alum,Sephardi/Mizrahi
+466,Site K,Supplementary school,Mixed/Other
+467,Site G,Supplementary school,Sephardi/Mizrahi
+468,Site G,Day school alum,Ashkenazi
+469,Site H,Supplementary school,Sephardi/Mizrahi
+470,Site F,Supplementary school,Ashkenazi
+471,Site G,Day school alum,Mixed/Other
+472,Site E,Supplementary school,Ashkenazi
+473,Site F,No formal Jewish education,Ashkenazi
+474,Site D,Day school alum,Mixed/Other
+475,Site I,No formal Jewish education,Ashkenazi
+476,Site I,Supplementary school,Ashkenazi
+477,Site I,Day school alum,Ashkenazi
+478,Site E,Supplementary school,Mixed/Other
+479,Site E,Day school alum,Ashkenazi
+480,Site F,Day school alum,Ashkenazi
+481,Site H,No formal Jewish education,Ashkenazi
+482,Site J,Supplementary school,Mixed/Other
+483,Site A,Jew by choice,Sephardi/Mizrahi
+484,Site L,Day school alum,Ashkenazi
+485,Site K,Day school alum,Ashkenazi
+486,Site L,Supplementary school,Ashkenazi
+487,Site D,No formal Jewish education,Sephardi/Mizrahi
+488,Site F,No formal Jewish education,Ashkenazi
+489,Site G,Day school alum,Mixed/Other
+490,Site B,Day school alum,Ashkenazi
+491,Site E,Day school alum,Ashkenazi
+492,Site A,Supplementary school,Sephardi/Mizrahi
+493,Site B,Day school alum,Ashkenazi
+494,Site F,Day school alum,Ashkenazi
+495,Site D,No formal Jewish education,Ashkenazi
+496,Site A,Day school alum,Sephardi/Mizrahi
+497,Site K,Jew by choice,Sephardi/Mizrahi
+498,Site B,Supplementary school,Ashkenazi
+499,Site C,Day school alum,Sephardi/Mizrahi
+500,Site C,No formal Jewish education,Sephardi/Mizrahi
+501,Site G,Day school alum,Ashkenazi
+502,Site L,Supplementary school,Ashkenazi
+503,Site A,Supplementary school,Sephardi/Mizrahi
+504,Site B,Day school alum,Sephardi/Mizrahi
+505,Site D,Jew by choice,Ashkenazi
+506,Site B,Day school alum,Ashkenazi
+507,Site A,Supplementary school,Sephardi/Mizrahi
+508,Site K,Day school alum,Sephardi/Mizrahi
+509,Site C,Supplementary school,Ashkenazi
+510,Site H,No formal Jewish education,Ashkenazi
+511,Site K,Day school alum,Ashkenazi
+512,Site I,Supplementary school,Mixed/Other
+513,Site A,Supplementary school,Ashkenazi
+514,Site E,Day school alum,Ashkenazi
+515,Site A,Supplementary school,Ashkenazi
+516,Site L,Jew by choice,Ashkenazi
+517,Site F,No formal Jewish education,Ashkenazi
+518,Site L,Supplementary school,Ashkenazi
+519,Site E,Day school alum,Sephardi/Mizrahi
+520,Site G,Day school alum,Ashkenazi
+521,Site A,No formal Jewish education,Mixed/Other
+522,Site L,No formal Jewish education,Ashkenazi
+523,Site K,No formal Jewish education,Ashkenazi
+524,Site G,Supplementary school,Ashkenazi
+525,Site C,Day school alum,Ashkenazi
+526,Site F,Supplementary school,Sephardi/Mizrahi
+527,Site F,Supplementary school,Ashkenazi
+528,Site J,Day school alum,Ashkenazi
+529,Site D,Supplementary school,Ashkenazi
+530,Site H,No formal Jewish education,Ashkenazi
+531,Site J,Day school alum,Mixed/Other
+532,Site C,Day school alum,Ashkenazi
+533,Site J,Day school alum,Sephardi/Mizrahi
+534,Site G,No formal Jewish education,Ashkenazi
+535,Site C,Supplementary school,Ashkenazi
+536,Site A,No formal Jewish education,Ashkenazi
+537,Site K,Supplementary school,Sephardi/Mizrahi
+538,Site K,Supplementary school,Sephardi/Mizrahi
+539,Site A,Day school alum,Ashkenazi
+540,Site G,Supplementary school,Ashkenazi
+541,Site B,Jew by choice,Ashkenazi
+542,Site A,No formal Jewish education,Ashkenazi
+543,Site A,No formal Jewish education,Ashkenazi
+544,Site L,No formal Jewish education,Ashkenazi
+545,Site G,Day school alum,Ashkenazi
+546,Site L,No formal Jewish education,Ashkenazi
+547,Site J,No formal Jewish education,Ashkenazi
+548,Site I,No formal Jewish education,Ashkenazi
+549,Site B,Jew by choice,Mixed/Other
+550,Site F,Day school alum,Ashkenazi
+551,Site G,Day school alum,Ashkenazi
+552,Site H,Jew by choice,Ashkenazi
+553,Site B,Supplementary school,Ashkenazi
+554,Site A,Jew by choice,Ashkenazi
+555,Site H,Supplementary school,Ashkenazi
+556,Site B,Supplementary school,Ashkenazi
+557,Site L,No formal Jewish education,Ashkenazi
+558,Site D,Supplementary school,Ashkenazi
+559,Site L,Day school alum,Ashkenazi
+560,Site E,Supplementary school,Sephardi/Mizrahi
+561,Site F,Day school alum,Ashkenazi
+562,Site J,Jew by choice,Sephardi/Mizrahi
+563,Site K,No formal Jewish education,Ashkenazi
+564,Site C,Day school alum,Ashkenazi
+565,Site F,Supplementary school,Sephardi/Mizrahi
+566,Site B,No formal Jewish education,Ashkenazi
+567,Site I,Day school alum,Mixed/Other
+568,Site I,Day school alum,Sephardi/Mizrahi
+569,Site B,Day school alum,Sephardi/Mizrahi
+570,Site K,Jew by choice,Ashkenazi
+571,Site L,Supplementary school,Ashkenazi
+572,Site K,Day school alum,Ashkenazi
+573,Site J,Day school alum,Sephardi/Mizrahi
+574,Site I,Day school alum,Mixed/Other
+575,Site D,Supplementary school,Ashkenazi
+576,Site L,Day school alum,Ashkenazi
+577,Site D,Supplementary school,Ashkenazi
+578,Site G,Jew by choice,Ashkenazi
+579,Site I,Supplementary school,Ashkenazi
+580,Site J,Day school alum,Ashkenazi
+581,Site D,Day school alum,Ashkenazi
+582,Site F,Day school alum,Ashkenazi
+583,Site F,Supplementary school,Ashkenazi
+584,Site E,Day school alum,Ashkenazi
+585,Site D,Day school alum,Sephardi/Mizrahi
+586,Site K,No formal Jewish education,Ashkenazi
+587,Site C,Supplementary school,Ashkenazi
+588,Site F,No formal Jewish education,Ashkenazi
+589,Site B,Supplementary school,Ashkenazi
+590,Site I,Day school alum,Sephardi/Mizrahi
+591,Site J,Supplementary school,Ashkenazi
+592,Site F,Supplementary school,Ashkenazi
+593,Site A,Day school alum,Sephardi/Mizrahi
+594,Site B,No formal Jewish education,Sephardi/Mizrahi
+595,Site D,Jew by choice,Ashkenazi
+596,Site B,No formal Jewish education,Mixed/Other
+597,Site C,Jew by choice,Ashkenazi
+598,Site G,Supplementary school,Sephardi/Mizrahi
+599,Site H,Day school alum,Ashkenazi
+600,Site I,No formal Jewish education,Ashkenazi
+601,Site L,No formal Jewish education,Sephardi/Mizrahi
+602,Site I,Day school alum,Ashkenazi
+603,Site F,Jew by choice,Ashkenazi
+604,Site E,Jew by choice,Mixed/Other
+605,Site K,Supplementary school,Ashkenazi
+606,Site A,Supplementary school,Ashkenazi
+607,Site I,Supplementary school,Sephardi/Mizrahi
+608,Site G,Supplementary school,Ashkenazi
+609,Site F,Day school alum,Ashkenazi
+610,Site C,Day school alum,Mixed/Other
+611,Site D,Jew by choice,Mixed/Other
+612,Site D,No formal Jewish education,Ashkenazi
+613,Site A,Jew by choice,Ashkenazi
+614,Site G,No formal Jewish education,Ashkenazi
+615,Site G,Day school alum,Ashkenazi
+616,Site E,No formal Jewish education,Ashkenazi
+617,Site K,Day school alum,Ashkenazi
+618,Site F,Jew by choice,Sephardi/Mizrahi
+619,Site A,Supplementary school,Sephardi/Mizrahi
+620,Site A,Supplementary school,Ashkenazi
+621,Site E,No formal Jewish education,Sephardi/Mizrahi
+622,Site C,Day school alum,Ashkenazi
+623,Site K,Supplementary school,Mixed/Other
+624,Site K,Supplementary school,Ashkenazi
+625,Site L,Day school alum,Ashkenazi
+626,Site G,Supplementary school,Ashkenazi
+627,Site F,Supplementary school,Ashkenazi
+628,Site K,Supplementary school,Ashkenazi
+629,Site H,Supplementary school,Ashkenazi
+630,Site K,Day school alum,Ashkenazi
+631,Site C,Day school alum,Ashkenazi
+632,Site C,No formal Jewish education,Ashkenazi
+633,Site A,Supplementary school,Ashkenazi
+634,Site E,Day school alum,Ashkenazi
+635,Site J,Day school alum,Ashkenazi
+636,Site G,Supplementary school,Ashkenazi
+637,Site G,Supplementary school,Ashkenazi
+638,Site B,Supplementary school,Sephardi/Mizrahi
+639,Site B,Supplementary school,Ashkenazi
+640,Site B,Supplementary school,Sephardi/Mizrahi
+641,Site E,Supplementary school,Mixed/Other
+642,Site K,Day school alum,Ashkenazi
+643,Site I,Supplementary school,Sephardi/Mizrahi
+644,Site J,Day school alum,Mixed/Other
+645,Site D,No formal Jewish education,Ashkenazi
+646,Site E,No formal Jewish education,Mixed/Other
+647,Site L,Supplementary school,Ashkenazi
+648,Site I,Day school alum,Ashkenazi
+649,Site I,No formal Jewish education,Ashkenazi
+650,Site G,Supplementary school,Ashkenazi
+651,Site B,No formal Jewish education,Ashkenazi
+652,Site I,Day school alum,Mixed/Other
+653,Site E,Supplementary school,Ashkenazi
+654,Site D,Supplementary school,Ashkenazi
+655,Site I,Day school alum,Sephardi/Mizrahi
+656,Site F,Supplementary school,Sephardi/Mizrahi
+657,Site C,Supplementary school,Ashkenazi
+658,Site K,No formal Jewish education,Ashkenazi
+659,Site E,Supplementary school,Sephardi/Mizrahi
+660,Site J,Supplementary school,Mixed/Other
+661,Site E,Day school alum,Ashkenazi
+662,Site D,Supplementary school,Sephardi/Mizrahi
+663,Site J,Supplementary school,Ashkenazi
+664,Site K,Day school alum,Mixed/Other
+665,Site D,Jew by choice,Ashkenazi
+666,Site E,No formal Jewish education,Ashkenazi
+667,Site G,No formal Jewish education,Mixed/Other
+668,Site I,Supplementary school,Mixed/Other
+669,Site G,Supplementary school,Ashkenazi
+670,Site I,No formal Jewish education,Ashkenazi
+671,Site J,Jew by choice,Ashkenazi
+672,Site E,No formal Jewish education,Ashkenazi
+673,Site K,Day school alum,Ashkenazi
+674,Site J,No formal Jewish education,Sephardi/Mizrahi
+675,Site L,Supplementary school,Ashkenazi
+676,Site F,Day school alum,Ashkenazi
+677,Site K,Day school alum,Ashkenazi
+678,Site L,Jew by choice,Mixed/Other
+679,Site L,Supplementary school,Sephardi/Mizrahi
+680,Site L,No formal Jewish education,Sephardi/Mizrahi
+681,Site E,Supplementary school,Ashkenazi
+682,Site K,Day school alum,Ashkenazi
+683,Site F,Supplementary school,Ashkenazi
+684,Site K,Day school alum,Ashkenazi
+685,Site J,Day school alum,Ashkenazi
+686,Site B,No formal Jewish education,Ashkenazi
+687,Site B,Supplementary school,Ashkenazi
+688,Site H,Day school alum,Ashkenazi
+689,Site C,Day school alum,Ashkenazi
+690,Site I,No formal Jewish education,Ashkenazi
+691,Site J,No formal Jewish education,Ashkenazi
+692,Site G,Day school alum,Sephardi/Mizrahi
+693,Site J,No formal Jewish education,Ashkenazi
+694,Site G,Supplementary school,Mixed/Other
+695,Site G,No formal Jewish education,Sephardi/Mizrahi
+696,Site C,No formal Jewish education,Sephardi/Mizrahi
+697,Site H,Day school alum,Sephardi/Mizrahi
+698,Site B,Supplementary school,Ashkenazi
+699,Site H,No formal Jewish education,Ashkenazi
+700,Site J,Jew by choice,Sephardi/Mizrahi
+701,Site J,No formal Jewish education,Ashkenazi
+702,Site B,No formal Jewish education,Ashkenazi
+703,Site J,Jew by choice,Sephardi/Mizrahi
+704,Site I,Day school alum,Mixed/Other
+705,Site B,Supplementary school,Ashkenazi
+706,Site A,No formal Jewish education,Ashkenazi
+707,Site H,Supplementary school,Ashkenazi
+708,Site E,Supplementary school,Ashkenazi
+709,Site F,Supplementary school,Sephardi/Mizrahi
+710,Site A,Day school alum,Ashkenazi
+711,Site C,Supplementary school,Ashkenazi
+712,Site H,Day school alum,Ashkenazi
+713,Site H,No formal Jewish education,Ashkenazi
+714,Site D,Jew by choice,Ashkenazi
+715,Site E,Day school alum,Ashkenazi
+716,Site F,Jew by choice,Ashkenazi
+717,Site E,Day school alum,Ashkenazi
+718,Site D,Day school alum,Ashkenazi
+719,Site D,Day school alum,Sephardi/Mizrahi
+720,Site G,Supplementary school,Ashkenazi
+721,Site G,No formal Jewish education,Ashkenazi
+722,Site H,Supplementary school,Ashkenazi
+723,Site C,Day school alum,Sephardi/Mizrahi
+724,Site C,Day school alum,Ashkenazi
+725,Site D,No formal Jewish education,Sephardi/Mizrahi
+726,Site J,Supplementary school,Ashkenazi
+727,Site K,Supplementary school,Mixed/Other
+728,Site J,Day school alum,Ashkenazi
+729,Site E,Supplementary school,Ashkenazi
+730,Site L,Day school alum,Sephardi/Mizrahi
+731,Site G,Day school alum,Ashkenazi
+732,Site E,Supplementary school,Ashkenazi
+733,Site H,Supplementary school,Mixed/Other
+734,Site K,Supplementary school,Ashkenazi
+735,Site F,Day school alum,Sephardi/Mizrahi
+736,Site B,Supplementary school,Ashkenazi
+737,Site D,Day school alum,Ashkenazi
+738,Site L,Supplementary school,Ashkenazi
+739,Site F,No formal Jewish education,Ashkenazi
+740,Site C,Supplementary school,Ashkenazi
+741,Site K,Supplementary school,Ashkenazi
+742,Site E,Day school alum,Ashkenazi
+743,Site D,Day school alum,Ashkenazi
+744,Site B,No formal Jewish education,Ashkenazi
+745,Site L,Day school alum,Ashkenazi
+746,Site K,No formal Jewish education,Ashkenazi
+747,Site E,Day school alum,Mixed/Other
+748,Site F,Day school alum,Ashkenazi
+749,Site D,No formal Jewish education,Ashkenazi
+750,Site L,No formal Jewish education,Ashkenazi
+751,Site L,Day school alum,Ashkenazi
+752,Site B,Jew by choice,Ashkenazi
+753,Site C,No formal Jewish education,Ashkenazi
+754,Site K,Supplementary school,Ashkenazi
+755,Site C,Supplementary school,Mixed/Other
+756,Site E,Day school alum,Mixed/Other
+757,Site J,Day school alum,Ashkenazi
+758,Site C,No formal Jewish education,Sephardi/Mizrahi
+759,Site K,Day school alum,Ashkenazi
+760,Site H,No formal Jewish education,Ashkenazi
+761,Site C,Jew by choice,Sephardi/Mizrahi
+762,Site A,No formal Jewish education,Ashkenazi
+763,Site C,Day school alum,Sephardi/Mizrahi
+764,Site G,Day school alum,Ashkenazi
+765,Site L,Day school alum,Mixed/Other
+766,Site F,Supplementary school,Ashkenazi
+767,Site B,Day school alum,Mixed/Other
+768,Site A,Day school alum,Sephardi/Mizrahi
+769,Site C,Day school alum,Ashkenazi
+770,Site F,No formal Jewish education,Sephardi/Mizrahi
+771,Site F,No formal Jewish education,Ashkenazi
+772,Site D,Supplementary school,Ashkenazi
+773,Site H,Day school alum,Ashkenazi
+774,Site C,No formal Jewish education,Ashkenazi
+775,Site D,Jew by choice,Ashkenazi
+776,Site L,Jew by choice,Ashkenazi
+777,Site G,Jew by choice,Ashkenazi
+778,Site H,No formal Jewish education,Ashkenazi
+779,Site G,No formal Jewish education,Ashkenazi
+780,Site B,Day school alum,Sephardi/Mizrahi
+781,Site G,Jew by choice,Ashkenazi
+782,Site J,Day school alum,Ashkenazi
+783,Site A,Supplementary school,Ashkenazi
+784,Site E,Jew by choice,Mixed/Other
+785,Site D,Jew by choice,Sephardi/Mizrahi
+786,Site H,Day school alum,Sephardi/Mizrahi
+787,Site K,Jew by choice,Ashkenazi
+788,Site E,Day school alum,Ashkenazi
+789,Site A,Day school alum,Sephardi/Mizrahi
+790,Site H,Day school alum,Ashkenazi
+791,Site D,No formal Jewish education,Ashkenazi
+792,Site I,Day school alum,Ashkenazi
+793,Site B,Supplementary school,Ashkenazi
+794,Site D,Supplementary school,Ashkenazi
+795,Site E,Day school alum,Mixed/Other
+796,Site J,No formal Jewish education,Ashkenazi
+797,Site G,No formal Jewish education,Mixed/Other
+798,Site H,Supplementary school,Ashkenazi
+799,Site I,Day school alum,Ashkenazi
+800,Site H,No formal Jewish education,Mixed/Other
+801,Site K,No formal Jewish education,Sephardi/Mizrahi
+802,Site C,Jew by choice,Sephardi/Mizrahi
+803,Site H,Day school alum,Ashkenazi
+804,Site D,Jew by choice,Ashkenazi
+805,Site G,Jew by choice,Mixed/Other
+806,Site E,Jew by choice,Ashkenazi
+807,Site L,Supplementary school,Ashkenazi
+808,Site A,No formal Jewish education,Ashkenazi
+809,Site G,Supplementary school,Ashkenazi
+810,Site A,No formal Jewish education,Ashkenazi
+811,Site E,Day school alum,Ashkenazi
+812,Site H,No formal Jewish education,Sephardi/Mizrahi
+813,Site C,Day school alum,Mixed/Other
+814,Site D,Day school alum,Sephardi/Mizrahi
+815,Site I,Supplementary school,Mixed/Other
+816,Site I,Day school alum,Mixed/Other
+817,Site H,Day school alum,Ashkenazi
+818,Site A,No formal Jewish education,Ashkenazi
+819,Site E,No formal Jewish education,Ashkenazi
+820,Site I,No formal Jewish education,Ashkenazi
+821,Site K,Jew by choice,Ashkenazi
+822,Site C,Day school alum,Mixed/Other
+823,Site E,No formal Jewish education,Sephardi/Mizrahi
+824,Site K,Day school alum,Ashkenazi
+825,Site B,No formal Jewish education,Mixed/Other
+826,Site K,Day school alum,Ashkenazi
+827,Site E,Day school alum,Ashkenazi
+828,Site I,No formal Jewish education,Sephardi/Mizrahi
+829,Site F,No formal Jewish education,Sephardi/Mizrahi
+830,Site E,Day school alum,Mixed/Other
+831,Site E,No formal Jewish education,Sephardi/Mizrahi
+832,Site A,Day school alum,Ashkenazi
+833,Site K,Supplementary school,Mixed/Other
+834,Site J,No formal Jewish education,Ashkenazi
+835,Site L,Day school alum,Ashkenazi
+836,Site G,Supplementary school,Sephardi/Mizrahi
+837,Site L,Supplementary school,Ashkenazi
+838,Site A,No formal Jewish education,Ashkenazi
+839,Site E,Day school alum,Sephardi/Mizrahi
+840,Site G,Supplementary school,Ashkenazi
+841,Site F,No formal Jewish education,Ashkenazi
+842,Site A,Day school alum,Ashkenazi
+843,Site B,Supplementary school,Ashkenazi
+844,Site F,Day school alum,Ashkenazi
+845,Site J,Supplementary school,Ashkenazi
+846,Site H,Supplementary school,Ashkenazi
+847,Site D,No formal Jewish education,Sephardi/Mizrahi
+848,Site J,Supplementary school,Mixed/Other
+849,Site K,No formal Jewish education,Ashkenazi
+850,Site D,No formal Jewish education,Sephardi/Mizrahi
+851,Site L,Day school alum,Ashkenazi
+852,Site C,Supplementary school,Ashkenazi
+853,Site G,No formal Jewish education,Ashkenazi
+854,Site D,Supplementary school,Ashkenazi
+855,Site I,Day school alum,Sephardi/Mizrahi
+856,Site A,Day school alum,Ashkenazi
+857,Site A,No formal Jewish education,Ashkenazi
+858,Site L,Day school alum,Sephardi/Mizrahi
+859,Site C,Supplementary school,Ashkenazi
+860,Site K,Jew by choice,Ashkenazi
+861,Site I,No formal Jewish education,Sephardi/Mizrahi
+862,Site H,Day school alum,Sephardi/Mizrahi
+863,Site I,No formal Jewish education,Ashkenazi
+864,Site A,No formal Jewish education,Ashkenazi
+865,Site A,No formal Jewish education,Ashkenazi
+866,Site B,Day school alum,Ashkenazi
+867,Site A,Jew by choice,Ashkenazi
+868,Site L,No formal Jewish education,Sephardi/Mizrahi
+869,Site F,Day school alum,Ashkenazi
+870,Site B,Supplementary school,Sephardi/Mizrahi
+871,Site D,Day school alum,Ashkenazi
+872,Site B,Day school alum,Mixed/Other
+873,Site K,Day school alum,Sephardi/Mizrahi
+874,Site J,Day school alum,Ashkenazi
+875,Site A,No formal Jewish education,Mixed/Other
+876,Site D,Supplementary school,Mixed/Other
+877,Site H,Supplementary school,Ashkenazi
+878,Site E,Supplementary school,Sephardi/Mizrahi
+879,Site C,Jew by choice,Sephardi/Mizrahi
+880,Site E,Supplementary school,Sephardi/Mizrahi
+881,Site F,Supplementary school,Sephardi/Mizrahi
+882,Site I,Day school alum,Ashkenazi
+883,Site G,Day school alum,Ashkenazi
+884,Site F,Day school alum,Ashkenazi
+885,Site H,Supplementary school,Ashkenazi
+886,Site J,Supplementary school,Ashkenazi
+887,Site B,Supplementary school,Ashkenazi
+888,Site F,No formal Jewish education,Ashkenazi
+889,Site J,Day school alum,Ashkenazi
+890,Site D,Supplementary school,Ashkenazi
+891,Site K,Jew by choice,Sephardi/Mizrahi
+892,Site C,Supplementary school,Sephardi/Mizrahi
+893,Site A,No formal Jewish education,Ashkenazi
+894,Site J,Supplementary school,Ashkenazi
+895,Site J,Day school alum,Ashkenazi
+896,Site C,Jew by choice,Ashkenazi
+897,Site L,Supplementary school,Ashkenazi
+898,Site H,Day school alum,Sephardi/Mizrahi
+899,Site A,Supplementary school,Ashkenazi
+900,Site H,Day school alum,Ashkenazi
+901,Site E,Supplementary school,Mixed/Other
+902,Site L,Supplementary school,Ashkenazi
+903,Site D,Day school alum,Ashkenazi
+904,Site B,Jew by choice,Sephardi/Mizrahi
+905,Site K,Day school alum,Sephardi/Mizrahi
+906,Site C,Supplementary school,Ashkenazi
+907,Site D,No formal Jewish education,Ashkenazi
+908,Site H,Supplementary school,Ashkenazi
+909,Site D,Jew by choice,Mixed/Other
+910,Site D,No formal Jewish education,Ashkenazi
+911,Site F,No formal Jewish education,Ashkenazi
+912,Site B,Supplementary school,Ashkenazi
+913,Site G,No formal Jewish education,Ashkenazi
+914,Site K,Day school alum,Ashkenazi
+915,Site L,No formal Jewish education,Ashkenazi
+916,Site I,Day school alum,Ashkenazi
+917,Site H,Day school alum,Sephardi/Mizrahi
+918,Site C,Supplementary school,Sephardi/Mizrahi
+919,Site K,Day school alum,Mixed/Other
+920,Site B,Jew by choice,Ashkenazi
+921,Site I,Day school alum,Ashkenazi
+922,Site K,Supplementary school,Ashkenazi
+923,Site F,No formal Jewish education,Mixed/Other
+924,Site G,No formal Jewish education,Ashkenazi
+925,Site J,Supplementary school,Sephardi/Mizrahi
+926,Site L,No formal Jewish education,Mixed/Other
+927,Site A,Day school alum,Ashkenazi
+928,Site G,No formal Jewish education,Ashkenazi
+929,Site E,Day school alum,Ashkenazi
+930,Site C,Day school alum,Mixed/Other
+931,Site K,Jew by choice,Ashkenazi
+932,Site B,Jew by choice,Ashkenazi
+933,Site E,Supplementary school,Ashkenazi
+934,Site F,Supplementary school,Ashkenazi
+935,Site C,No formal Jewish education,Ashkenazi
+936,Site I,Supplementary school,Sephardi/Mizrahi
+937,Site H,Supplementary school,Ashkenazi
+938,Site A,Day school alum,Mixed/Other
+939,Site B,Supplementary school,Ashkenazi
+940,Site E,Day school alum,Mixed/Other
+941,Site K,Day school alum,Ashkenazi
+942,Site E,Day school alum,Ashkenazi
+943,Site F,No formal Jewish education,Mixed/Other
+944,Site I,No formal Jewish education,Ashkenazi
+945,Site J,No formal Jewish education,Ashkenazi
+946,Site C,Jew by choice,Ashkenazi
+947,Site I,Day school alum,Sephardi/Mizrahi
+948,Site K,Jew by choice,Ashkenazi
+949,Site K,No formal Jewish education,Sephardi/Mizrahi
+950,Site D,Supplementary school,Sephardi/Mizrahi
+951,Site J,Supplementary school,Mixed/Other
+952,Site J,Day school alum,Mixed/Other
+953,Site B,Day school alum,Ashkenazi
+954,Site J,Day school alum,Sephardi/Mizrahi
+955,Site L,Supplementary school,Sephardi/Mizrahi
+956,Site K,Day school alum,Ashkenazi
+957,Site K,Jew by choice,Sephardi/Mizrahi
+958,Site D,Jew by choice,Ashkenazi
+959,Site F,Supplementary school,Ashkenazi
+960,Site K,No formal Jewish education,Ashkenazi
+961,Site B,Supplementary school,Ashkenazi
+962,Site C,Day school alum,Ashkenazi
+963,Site C,Supplementary school,Ashkenazi
+964,Site E,Day school alum,Sephardi/Mizrahi
+965,Site B,Supplementary school,Ashkenazi
+966,Site C,No formal Jewish education,Ashkenazi
+967,Site L,Day school alum,Mixed/Other
+968,Site F,Day school alum,Ashkenazi
+969,Site J,Day school alum,Ashkenazi
+970,Site A,Day school alum,Ashkenazi
+971,Site A,Day school alum,Ashkenazi
+972,Site L,No formal Jewish education,Sephardi/Mizrahi
+973,Site L,Day school alum,Ashkenazi
+974,Site A,No formal Jewish education,Mixed/Other
+975,Site C,Day school alum,Ashkenazi
+976,Site F,Supplementary school,Ashkenazi
+977,Site H,No formal Jewish education,Ashkenazi
+978,Site K,Jew by choice,Sephardi/Mizrahi
+979,Site A,Supplementary school,Sephardi/Mizrahi
+980,Site B,Supplementary school,Ashkenazi
+981,Site A,No formal Jewish education,Ashkenazi
+982,Site H,Day school alum,Ashkenazi
+983,Site G,Day school alum,Mixed/Other
+984,Site G,Day school alum,Ashkenazi
+985,Site C,Day school alum,Ashkenazi
+986,Site J,Supplementary school,Ashkenazi
+987,Site K,Supplementary school,Ashkenazi
+988,Site I,Jew by choice,Ashkenazi
+989,Site L,Day school alum,Ashkenazi
+990,Site J,No formal Jewish education,Ashkenazi
+991,Site B,Supplementary school,Sephardi/Mizrahi
+992,Site J,Jew by choice,Sephardi/Mizrahi
+993,Site H,Jew by choice,Ashkenazi
+994,Site G,Supplementary school,Ashkenazi
+995,Site C,Supplementary school,Sephardi/Mizrahi
+996,Site E,No formal Jewish education,Ashkenazi
+997,Site E,Day school alum,Ashkenazi
+998,Site B,No formal Jewish education,Ashkenazi
+999,Site E,No formal Jewish education,Mixed/Other
+1000,Site B,Jew by choice,Ashkenazi
+1001,Site F,Day school alum,Sephardi/Mizrahi
+1002,Site K,Supplementary school,Mixed/Other
+1003,Site I,Supplementary school,Ashkenazi
+1004,Site D,Day school alum,Ashkenazi
+1005,Site G,No formal Jewish education,Sephardi/Mizrahi
+1006,Site K,Supplementary school,Ashkenazi
+1007,Site L,Supplementary school,Ashkenazi
+1008,Site D,Supplementary school,Ashkenazi
+1009,Site D,Day school alum,Sephardi/Mizrahi
+1010,Site A,No formal Jewish education,Sephardi/Mizrahi
+1011,Site J,No formal Jewish education,Ashkenazi
+1012,Site D,Day school alum,Ashkenazi
+1013,Site E,Supplementary school,Ashkenazi
+1014,Site E,Day school alum,Sephardi/Mizrahi
+1015,Site B,Day school alum,Ashkenazi
+1016,Site B,Day school alum,Ashkenazi
+1017,Site G,No formal Jewish education,Ashkenazi
+1018,Site F,No formal Jewish education,Ashkenazi
+1019,Site D,Supplementary school,Ashkenazi
+1020,Site J,Day school alum,Ashkenazi
+1021,Site C,Day school alum,Sephardi/Mizrahi
+1022,Site E,Day school alum,Ashkenazi
+1023,Site D,Jew by choice,Sephardi/Mizrahi
+1024,Site F,Day school alum,Ashkenazi
+1025,Site B,Day school alum,Ashkenazi
+1026,Site L,Jew by choice,Ashkenazi
+1027,Site D,Jew by choice,Ashkenazi
+1028,Site C,Supplementary school,Ashkenazi
+1029,Site I,Day school alum,Ashkenazi
+1030,Site G,Day school alum,Mixed/Other
+1031,Site I,Supplementary school,Ashkenazi
+1032,Site L,Day school alum,Ashkenazi
+1033,Site I,Day school alum,Sephardi/Mizrahi
+1034,Site F,Jew by choice,Ashkenazi
+1035,Site D,Day school alum,Ashkenazi
+1036,Site H,Day school alum,Ashkenazi
+1037,Site K,Day school alum,Sephardi/Mizrahi
+1038,Site G,Day school alum,Ashkenazi
+1039,Site G,Day school alum,Ashkenazi
+1040,Site B,Jew by choice,Sephardi/Mizrahi
+1041,Site F,Jew by choice,Ashkenazi
+1042,Site I,Jew by choice,Ashkenazi
+1043,Site J,Supplementary school,Ashkenazi
+1044,Site K,Jew by choice,Ashkenazi
+1045,Site H,Jew by choice,Ashkenazi
+1046,Site L,Day school alum,Ashkenazi
+1047,Site A,Supplementary school,Ashkenazi
+1048,Site H,Supplementary school,Ashkenazi
+1049,Site D,Day school alum,Ashkenazi
+1050,Site E,No formal Jewish education,Sephardi/Mizrahi
+1051,Site L,Supplementary school,Sephardi/Mizrahi
+1052,Site I,Day school alum,Sephardi/Mizrahi
+1053,Site F,No formal Jewish education,Ashkenazi
+1054,Site L,Supplementary school,Sephardi/Mizrahi
+1055,Site E,Day school alum,Sephardi/Mizrahi
+1056,Site L,Supplementary school,Mixed/Other
+1057,Site D,Day school alum,Ashkenazi
+1058,Site D,Supplementary school,Ashkenazi
+1059,Site H,Day school alum,Ashkenazi
+1060,Site L,Day school alum,Ashkenazi
+1061,Site A,Day school alum,Ashkenazi
+1062,Site I,Day school alum,Ashkenazi
+1063,Site E,No formal Jewish education,Sephardi/Mizrahi
+1064,Site K,No formal Jewish education,Ashkenazi
+1065,Site J,Day school alum,Ashkenazi
+1066,Site C,Supplementary school,Ashkenazi
+1067,Site I,Jew by choice,Ashkenazi
+1068,Site L,Day school alum,Ashkenazi
+1069,Site B,Supplementary school,Sephardi/Mizrahi
+1070,Site J,No formal Jewish education,Ashkenazi
+1071,Site B,Supplementary school,Ashkenazi
+1072,Site B,Jew by choice,Ashkenazi
+1073,Site D,Day school alum,Ashkenazi
+1074,Site G,Day school alum,Ashkenazi
+1075,Site J,Jew by choice,Ashkenazi
+1076,Site B,Supplementary school,Ashkenazi
+1077,Site A,Supplementary school,Ashkenazi
+1078,Site I,Jew by choice,Ashkenazi
+1079,Site D,Jew by choice,Mixed/Other
+1080,Site H,Jew by choice,Ashkenazi
+1081,Site F,Day school alum,Ashkenazi
+1082,Site G,Supplementary school,Ashkenazi
+1083,Site D,No formal Jewish education,Ashkenazi
+1084,Site K,Supplementary school,Sephardi/Mizrahi
+1085,Site B,No formal Jewish education,Ashkenazi
+1086,Site J,No formal Jewish education,Sephardi/Mizrahi
+1087,Site F,No formal Jewish education,Ashkenazi
+1088,Site B,Day school alum,Ashkenazi
+1089,Site K,No formal Jewish education,Ashkenazi
+1090,Site J,Jew by choice,Sephardi/Mizrahi
+1091,Site B,Supplementary school,Ashkenazi
+1092,Site G,Day school alum,Ashkenazi
+1093,Site B,No formal Jewish education,Sephardi/Mizrahi
+1094,Site C,Day school alum,Sephardi/Mizrahi
+1095,Site D,Day school alum,Ashkenazi
+1096,Site E,Supplementary school,Sephardi/Mizrahi
+1097,Site L,No formal Jewish education,Sephardi/Mizrahi
+1098,Site G,No formal Jewish education,Ashkenazi
+1099,Site F,No formal Jewish education,Ashkenazi
+1100,Site K,Day school alum,Mixed/Other
+1101,Site A,Day school alum,Sephardi/Mizrahi
+1102,Site K,Jew by choice,Ashkenazi
+1103,Site A,Supplementary school,Ashkenazi
+1104,Site B,Jew by choice,Ashkenazi
+1105,Site A,Supplementary school,Sephardi/Mizrahi
+1106,Site F,Day school alum,Ashkenazi
+1107,Site L,No formal Jewish education,Ashkenazi
+1108,Site K,Day school alum,Ashkenazi
+1109,Site A,Day school alum,Ashkenazi
+1110,Site H,Supplementary school,Ashkenazi
+1111,Site L,No formal Jewish education,Mixed/Other
+1112,Site K,Supplementary school,Ashkenazi
+1113,Site D,Supplementary school,Ashkenazi
+1114,Site H,Supplementary school,Ashkenazi
+1115,Site E,Jew by choice,Mixed/Other
+1116,Site C,Jew by choice,Ashkenazi
+1117,Site K,Supplementary school,Sephardi/Mizrahi
+1118,Site G,Supplementary school,Ashkenazi
+1119,Site F,Day school alum,Sephardi/Mizrahi
+1120,Site G,No formal Jewish education,Ashkenazi
+1121,Site C,No formal Jewish education,Ashkenazi
+1122,Site K,Day school alum,Ashkenazi
+1123,Site H,Day school alum,Ashkenazi
+1124,Site E,Day school alum,Sephardi/Mizrahi
+1125,Site H,Supplementary school,Ashkenazi
+1126,Site C,Supplementary school,Ashkenazi
+1127,Site F,Day school alum,Ashkenazi
+1128,Site I,Jew by choice,Ashkenazi
+1129,Site J,Day school alum,Ashkenazi
+1130,Site F,Day school alum,Ashkenazi
+1131,Site I,No formal Jewish education,Ashkenazi
+1132,Site F,No formal Jewish education,Ashkenazi
+1133,Site A,No formal Jewish education,Ashkenazi
+1134,Site L,Jew by choice,Ashkenazi
+1135,Site K,Jew by choice,Ashkenazi
+1136,Site I,Supplementary school,Ashkenazi
+1137,Site A,Supplementary school,Ashkenazi
+1138,Site I,Day school alum,Ashkenazi
+1139,Site C,Supplementary school,Ashkenazi
+1140,Site L,Day school alum,Ashkenazi
+1141,Site B,Day school alum,Ashkenazi
+1142,Site I,Supplementary school,Sephardi/Mizrahi
+1143,Site E,Day school alum,Ashkenazi
+1144,Site L,Supplementary school,Ashkenazi
+1145,Site J,Jew by choice,Sephardi/Mizrahi
+1146,Site H,Supplementary school,Ashkenazi
+1147,Site G,No formal Jewish education,Ashkenazi
+1148,Site H,Day school alum,Ashkenazi
+1149,Site H,Supplementary school,Ashkenazi
+1150,Site D,Day school alum,Sephardi/Mizrahi
+1151,Site G,Day school alum,Sephardi/Mizrahi
+1152,Site C,Day school alum,Ashkenazi
+1153,Site D,Supplementary school,Ashkenazi
+1154,Site G,No formal Jewish education,Sephardi/Mizrahi
+1155,Site H,No formal Jewish education,Ashkenazi
+1156,Site A,Jew by choice,Sephardi/Mizrahi
+1157,Site L,Jew by choice,Ashkenazi
+1158,Site C,No formal Jewish education,Ashkenazi
+1159,Site G,No formal Jewish education,Ashkenazi
+1160,Site I,Supplementary school,Ashkenazi
+1161,Site D,Day school alum,Ashkenazi
+1162,Site I,No formal Jewish education,Ashkenazi
+1163,Site G,Supplementary school,Ashkenazi
+1164,Site A,Jew by choice,Mixed/Other
+1165,Site K,Day school alum,Mixed/Other
+1166,Site B,Jew by choice,Ashkenazi
+1167,Site B,Day school alum,Ashkenazi
+1168,Site H,Day school alum,Ashkenazi
+1169,Site C,Supplementary school,Sephardi/Mizrahi
+1170,Site E,Day school alum,Ashkenazi
+1171,Site A,Supplementary school,Ashkenazi
+1172,Site H,Supplementary school,Ashkenazi
+1173,Site K,Day school alum,Mixed/Other
+1174,Site B,No formal Jewish education,Ashkenazi
+1175,Site G,No formal Jewish education,Sephardi/Mizrahi
+1176,Site K,Day school alum,Ashkenazi
+1177,Site C,Day school alum,Ashkenazi
+1178,Site D,No formal Jewish education,Mixed/Other
+1179,Site F,Supplementary school,Sephardi/Mizrahi
+1180,Site E,No formal Jewish education,Ashkenazi
+1181,Site B,Jew by choice,Mixed/Other
+1182,Site F,No formal Jewish education,Ashkenazi
+1183,Site K,Supplementary school,Ashkenazi
+1184,Site H,No formal Jewish education,Ashkenazi
+1185,Site D,Day school alum,Ashkenazi
+1186,Site L,No formal Jewish education,Ashkenazi
+1187,Site B,Day school alum,Ashkenazi
+1188,Site C,Supplementary school,Sephardi/Mizrahi
+1189,Site L,Supplementary school,Ashkenazi
+1190,Site B,Day school alum,Sephardi/Mizrahi
+1191,Site J,No formal Jewish education,Ashkenazi
+1192,Site B,Supplementary school,Ashkenazi
+1193,Site C,Jew by choice,Sephardi/Mizrahi
+1194,Site J,Day school alum,Ashkenazi
+1195,Site H,No formal Jewish education,Ashkenazi
+1196,Site E,Day school alum,Mixed/Other
+1197,Site D,Day school alum,Ashkenazi
+1198,Site L,Supplementary school,Sephardi/Mizrahi
+1199,Site F,Jew by choice,Ashkenazi
+1200,Site A,Supplementary school,Sephardi/Mizrahi
+1201,Site J,Supplementary school,Ashkenazi
+1202,Site G,Jew by choice,Ashkenazi
+1203,Site C,Day school alum,Ashkenazi
+1204,Site J,No formal Jewish education,Ashkenazi
+1205,Site G,No formal Jewish education,Sephardi/Mizrahi
+1206,Site G,No formal Jewish education,Ashkenazi
+1207,Site K,Supplementary school,Ashkenazi
+1208,Site E,No formal Jewish education,Mixed/Other
+1209,Site A,Jew by choice,Ashkenazi
+1210,Site J,Supplementary school,Ashkenazi
+1211,Site C,Supplementary school,Mixed/Other
+1212,Site G,No formal Jewish education,Ashkenazi
+1213,Site F,Supplementary school,Ashkenazi
+1214,Site K,Day school alum,Ashkenazi
+1215,Site A,Jew by choice,Sephardi/Mizrahi
+1216,Site C,No formal Jewish education,Ashkenazi
+1217,Site E,Supplementary school,Ashkenazi
+1218,Site H,Supplementary school,Ashkenazi
+1219,Site C,Supplementary school,Ashkenazi
+1220,Site H,Day school alum,Ashkenazi
+1221,Site C,Supplementary school,Ashkenazi
+1222,Site K,Day school alum,Ashkenazi
+1223,Site L,Supplementary school,Sephardi/Mizrahi
+1224,Site B,No formal Jewish education,Sephardi/Mizrahi
+1225,Site H,Day school alum,Ashkenazi
+1226,Site J,No formal Jewish education,Ashkenazi
+1227,Site E,No formal Jewish education,Mixed/Other
+1228,Site I,No formal Jewish education,Ashkenazi
+1229,Site J,Day school alum,Sephardi/Mizrahi
+1230,Site K,No formal Jewish education,Ashkenazi
+1231,Site G,Day school alum,Mixed/Other
+1232,Site H,Day school alum,Ashkenazi
+1233,Site B,Day school alum,Ashkenazi
+1234,Site F,Supplementary school,Ashkenazi
+1235,Site I,No formal Jewish education,Sephardi/Mizrahi
+1236,Site J,Supplementary school,Ashkenazi
+1237,Site E,Jew by choice,Ashkenazi
+1238,Site D,Supplementary school,Ashkenazi
+1239,Site I,Day school alum,Mixed/Other
+1240,Site A,Day school alum,Ashkenazi
+1241,Site C,Day school alum,Ashkenazi
+1242,Site I,No formal Jewish education,Mixed/Other
+1243,Site I,No formal Jewish education,Mixed/Other
+1244,Site J,Supplementary school,Sephardi/Mizrahi
+1245,Site J,Day school alum,Ashkenazi
+1246,Site J,Supplementary school,Ashkenazi
+1247,Site D,No formal Jewish education,Mixed/Other
+1248,Site F,Day school alum,Sephardi/Mizrahi
+1249,Site H,Supplementary school,Sephardi/Mizrahi
+1250,Site I,Day school alum,Ashkenazi
+1251,Site E,No formal Jewish education,Mixed/Other
+1252,Site I,Supplementary school,Ashkenazi
+1253,Site C,Supplementary school,Ashkenazi
+1254,Site D,Supplementary school,Mixed/Other
+1255,Site I,Supplementary school,Sephardi/Mizrahi
+1256,Site J,No formal Jewish education,Ashkenazi
+1257,Site A,Day school alum,Ashkenazi
+1258,Site L,Day school alum,Ashkenazi
+1259,Site J,Day school alum,Ashkenazi
+1260,Site E,Day school alum,Ashkenazi
+1261,Site H,No formal Jewish education,Ashkenazi
+1262,Site D,Day school alum,Ashkenazi
+1263,Site B,Supplementary school,Sephardi/Mizrahi
+1264,Site H,No formal Jewish education,Ashkenazi
+1265,Site K,Day school alum,Ashkenazi
+1266,Site K,Day school alum,Ashkenazi
+1267,Site A,Supplementary school,Sephardi/Mizrahi
+1268,Site H,Day school alum,Ashkenazi
+1269,Site A,Day school alum,Mixed/Other
+1270,Site L,No formal Jewish education,Ashkenazi
+1271,Site E,Day school alum,Ashkenazi
+1272,Site L,No formal Jewish education,Ashkenazi
+1273,Site G,Supplementary school,Sephardi/Mizrahi
+1274,Site I,No formal Jewish education,Ashkenazi
+1275,Site A,Jew by choice,Ashkenazi
+1276,Site I,No formal Jewish education,Ashkenazi
+1277,Site H,Supplementary school,Sephardi/Mizrahi
+1278,Site C,Supplementary school,Ashkenazi
+1279,Site F,No formal Jewish education,Mixed/Other
+1280,Site E,Supplementary school,Ashkenazi
+1281,Site A,Supplementary school,Mixed/Other
+1282,Site J,Day school alum,Ashkenazi
+1283,Site I,Supplementary school,Sephardi/Mizrahi
+1284,Site E,Supplementary school,Ashkenazi
+1285,Site D,Day school alum,Ashkenazi
+1286,Site C,Day school alum,Ashkenazi
+1287,Site J,Day school alum,Ashkenazi
+1288,Site A,Day school alum,Mixed/Other
+1289,Site G,Day school alum,Ashkenazi
+1290,Site C,Day school alum,Mixed/Other
+1291,Site A,Jew by choice,Ashkenazi
+1292,Site G,Day school alum,Ashkenazi
+1293,Site D,Supplementary school,Sephardi/Mizrahi
+1294,Site L,Jew by choice,Ashkenazi
+1295,Site I,Supplementary school,Ashkenazi
+1296,Site E,No formal Jewish education,Ashkenazi
+1297,Site L,Day school alum,Sephardi/Mizrahi
+1298,Site J,Jew by choice,Ashkenazi
+1299,Site F,Supplementary school,Ashkenazi
+1300,Site B,No formal Jewish education,Sephardi/Mizrahi
+1301,Site A,Day school alum,Mixed/Other
+1302,Site J,Day school alum,Ashkenazi
+1303,Site F,Day school alum,Ashkenazi
+1304,Site L,Day school alum,Sephardi/Mizrahi
+1305,Site F,Supplementary school,Ashkenazi
+1306,Site G,Supplementary school,Ashkenazi
+1307,Site J,No formal Jewish education,Ashkenazi
+1308,Site F,Supplementary school,Ashkenazi
+1309,Site G,Day school alum,Sephardi/Mizrahi
+1310,Site K,Supplementary school,Ashkenazi
+1311,Site C,Day school alum,Ashkenazi
+1312,Site C,Jew by choice,Ashkenazi
+1313,Site L,No formal Jewish education,Ashkenazi
+1314,Site L,Supplementary school,Ashkenazi
+1315,Site L,Day school alum,Ashkenazi
+1316,Site L,Supplementary school,Mixed/Other
+1317,Site A,Day school alum,Ashkenazi
+1318,Site L,Jew by choice,Sephardi/Mizrahi
+1319,Site B,Supplementary school,Ashkenazi
+1320,Site K,No formal Jewish education,Ashkenazi
+1321,Site I,Day school alum,Ashkenazi
+1322,Site G,Supplementary school,Mixed/Other
+1323,Site F,Day school alum,Ashkenazi
+1324,Site I,Supplementary school,Ashkenazi
+1325,Site H,Jew by choice,Ashkenazi
+1326,Site G,Supplementary school,Ashkenazi
+1327,Site A,No formal Jewish education,Ashkenazi
+1328,Site D,Day school alum,Mixed/Other
+1329,Site C,Day school alum,Sephardi/Mizrahi
+1330,Site L,Day school alum,Sephardi/Mizrahi
+1331,Site K,Day school alum,Ashkenazi
+1332,Site A,Day school alum,Ashkenazi
+1333,Site H,No formal Jewish education,Ashkenazi
+1334,Site D,Supplementary school,Sephardi/Mizrahi
+1335,Site G,Supplementary school,Ashkenazi
+1336,Site L,Supplementary school,Ashkenazi
+1337,Site H,Day school alum,Ashkenazi
+1338,Site L,No formal Jewish education,Sephardi/Mizrahi
+1339,Site D,Supplementary school,Ashkenazi
+1340,Site D,No formal Jewish education,Ashkenazi
+1341,Site K,No formal Jewish education,Ashkenazi
+1342,Site L,No formal Jewish education,Ashkenazi
+1343,Site H,Supplementary school,Ashkenazi
+1344,Site J,No formal Jewish education,Ashkenazi
+1345,Site E,No formal Jewish education,Mixed/Other
+1346,Site J,No formal Jewish education,Sephardi/Mizrahi
+1347,Site C,Day school alum,Ashkenazi
+1348,Site G,Supplementary school,Mixed/Other
+1349,Site I,No formal Jewish education,Ashkenazi
+1350,Site E,Day school alum,Ashkenazi
+1351,Site D,Supplementary school,Sephardi/Mizrahi
+1352,Site A,Supplementary school,Mixed/Other
+1353,Site F,Day school alum,Ashkenazi
+1354,Site E,Day school alum,Ashkenazi
+1355,Site H,No formal Jewish education,Ashkenazi
+1356,Site E,Day school alum,Ashkenazi
+1357,Site I,Day school alum,Mixed/Other
+1358,Site A,Jew by choice,Ashkenazi
+1359,Site L,No formal Jewish education,Ashkenazi
+1360,Site B,Supplementary school,Ashkenazi
+1361,Site E,No formal Jewish education,Ashkenazi
+1362,Site D,Day school alum,Mixed/Other
+1363,Site J,No formal Jewish education,Sephardi/Mizrahi
+1364,Site F,Supplementary school,Ashkenazi
+1365,Site J,Day school alum,Mixed/Other
+1366,Site J,Day school alum,Ashkenazi
+1367,Site H,Supplementary school,Ashkenazi
+1368,Site H,Day school alum,Ashkenazi
+1369,Site G,No formal Jewish education,Ashkenazi
+1370,Site G,Jew by choice,Ashkenazi
+1371,Site J,Jew by choice,Ashkenazi
+1372,Site J,Supplementary school,Ashkenazi
+1373,Site F,Day school alum,Ashkenazi
+1374,Site K,Day school alum,Ashkenazi
+1375,Site A,Supplementary school,Sephardi/Mizrahi
+1376,Site F,Day school alum,Mixed/Other
+1377,Site I,Day school alum,Ashkenazi
+1378,Site H,No formal Jewish education,Sephardi/Mizrahi
+1379,Site E,Day school alum,Sephardi/Mizrahi
+1380,Site L,Supplementary school,Ashkenazi
+1381,Site A,No formal Jewish education,Mixed/Other
+1382,Site A,Day school alum,Mixed/Other
+1383,Site F,Supplementary school,Ashkenazi
+1384,Site H,No formal Jewish education,Ashkenazi
+1385,Site E,Supplementary school,Mixed/Other
+1386,Site J,Day school alum,Sephardi/Mizrahi
+1387,Site H,Day school alum,Ashkenazi
+1388,Site F,Jew by choice,Ashkenazi
+1389,Site D,Supplementary school,Ashkenazi
+1390,Site I,Day school alum,Ashkenazi
+1391,Site F,Day school alum,Sephardi/Mizrahi
+1392,Site K,Day school alum,Ashkenazi
+1393,Site C,No formal Jewish education,Sephardi/Mizrahi
+1394,Site J,Day school alum,Ashkenazi
+1395,Site I,No formal Jewish education,Ashkenazi
+1396,Site G,Jew by choice,Ashkenazi
+1397,Site L,Supplementary school,Ashkenazi
+1398,Site I,Supplementary school,Mixed/Other
+1399,Site L,Day school alum,Ashkenazi
+1400,Site I,Day school alum,Mixed/Other
+1401,Site D,Supplementary school,Sephardi/Mizrahi
+1402,Site E,No formal Jewish education,Sephardi/Mizrahi
+1403,Site K,Supplementary school,Ashkenazi
+1404,Site A,No formal Jewish education,Sephardi/Mizrahi
+1405,Site K,No formal Jewish education,Ashkenazi
+1406,Site L,Supplementary school,Sephardi/Mizrahi
+1407,Site K,Supplementary school,Ashkenazi
+1408,Site F,Supplementary school,Ashkenazi
+1409,Site I,Supplementary school,Ashkenazi
+1410,Site D,Supplementary school,Ashkenazi
+1411,Site C,Day school alum,Sephardi/Mizrahi
+1412,Site D,Day school alum,Ashkenazi
+1413,Site K,Jew by choice,Mixed/Other
+1414,Site E,Day school alum,Ashkenazi
+1415,Site I,Day school alum,Ashkenazi
+1416,Site G,Day school alum,Ashkenazi
+1417,Site L,Supplementary school,Ashkenazi
+1418,Site G,Supplementary school,Ashkenazi
+1419,Site F,Day school alum,Ashkenazi
+1420,Site E,No formal Jewish education,Ashkenazi
+1421,Site I,Supplementary school,Ashkenazi
+1422,Site A,Day school alum,Ashkenazi
+1423,Site L,Supplementary school,Ashkenazi
+1424,Site L,Supplementary school,Ashkenazi
+1425,Site B,Supplementary school,Ashkenazi
+1426,Site A,Day school alum,Sephardi/Mizrahi
+1427,Site K,Supplementary school,Ashkenazi
+1428,Site L,Supplementary school,Sephardi/Mizrahi
+1429,Site F,Day school alum,Ashkenazi
+1430,Site A,Supplementary school,Ashkenazi
+1431,Site B,No formal Jewish education,Ashkenazi
+1432,Site G,Jew by choice,Sephardi/Mizrahi
+1433,Site L,Supplementary school,Ashkenazi
+1434,Site J,Supplementary school,Ashkenazi
+1435,Site A,Day school alum,Ashkenazi
+1436,Site H,Supplementary school,Ashkenazi
+1437,Site J,Jew by choice,Ashkenazi
+1438,Site I,Day school alum,Sephardi/Mizrahi
+1439,Site F,Supplementary school,Ashkenazi
+1440,Site B,Jew by choice,Sephardi/Mizrahi
+1441,Site I,No formal Jewish education,Ashkenazi
+1442,Site K,Supplementary school,Mixed/Other
+1443,Site G,Supplementary school,Sephardi/Mizrahi
+1444,Site H,Day school alum,Ashkenazi
+1445,Site B,Supplementary school,Ashkenazi
+1446,Site L,Supplementary school,Mixed/Other
+1447,Site E,Day school alum,Ashkenazi
+1448,Site L,Supplementary school,Ashkenazi
+1449,Site B,Supplementary school,Sephardi/Mizrahi
+1450,Site J,No formal Jewish education,Ashkenazi
+1451,Site J,Supplementary school,Sephardi/Mizrahi
+1452,Site J,Day school alum,Ashkenazi
+1453,Site D,Supplementary school,Mixed/Other
+1454,Site L,Supplementary school,Ashkenazi
+1455,Site E,Supplementary school,Ashkenazi
+1456,Site I,Supplementary school,Ashkenazi
+1457,Site A,Supplementary school,Ashkenazi
+1458,Site H,No formal Jewish education,Mixed/Other
+1459,Site D,Jew by choice,Ashkenazi
+1460,Site G,Supplementary school,Ashkenazi
+1461,Site I,Supplementary school,Sephardi/Mizrahi
+1462,Site G,Day school alum,Ashkenazi
+1463,Site A,Day school alum,Ashkenazi
+1464,Site H,Day school alum,Ashkenazi
+1465,Site E,Supplementary school,Ashkenazi
+1466,Site H,Day school alum,Ashkenazi
+1467,Site I,Day school alum,Mixed/Other
+1468,Site A,Jew by choice,Mixed/Other
+1469,Site D,Supplementary school,Ashkenazi
+1470,Site B,Day school alum,Mixed/Other
+1471,Site I,Day school alum,Ashkenazi
+1472,Site F,No formal Jewish education,Ashkenazi
+1473,Site B,Supplementary school,Ashkenazi
+1474,Site D,Supplementary school,Ashkenazi
+1475,Site L,Day school alum,Ashkenazi
+1476,Site I,Jew by choice,Ashkenazi
+1477,Site E,Day school alum,Ashkenazi
+1478,Site L,Day school alum,Mixed/Other
+1479,Site I,Supplementary school,Ashkenazi
+1480,Site D,Jew by choice,Sephardi/Mizrahi
+1481,Site B,Day school alum,Mixed/Other
+1482,Site J,Day school alum,Ashkenazi
+1483,Site D,Day school alum,Ashkenazi
+1484,Site E,Jew by choice,Ashkenazi
+1485,Site D,Supplementary school,Ashkenazi
+1486,Site I,No formal Jewish education,Ashkenazi
+1487,Site B,Jew by choice,Ashkenazi
+1488,Site B,No formal Jewish education,Ashkenazi
+1489,Site H,Supplementary school,Ashkenazi
+1490,Site H,Day school alum,Ashkenazi
+1491,Site H,Day school alum,Sephardi/Mizrahi
+1492,Site G,Day school alum,Sephardi/Mizrahi
+1493,Site C,Day school alum,Ashkenazi
+1494,Site J,No formal Jewish education,Sephardi/Mizrahi
+1495,Site L,No formal Jewish education,Sephardi/Mizrahi
+1496,Site B,No formal Jewish education,Sephardi/Mizrahi
+1497,Site D,Supplementary school,Mixed/Other
+1498,Site G,Supplementary school,Ashkenazi
+1499,Site F,Supplementary school,Ashkenazi
+1500,Site K,Day school alum,Ashkenazi
+1501,Site L,Jew by choice,Ashkenazi
+1502,Site I,Day school alum,Sephardi/Mizrahi
+1503,Site E,Day school alum,Ashkenazi
+1504,Site B,Supplementary school,Ashkenazi
+1505,Site I,Day school alum,Sephardi/Mizrahi
+1506,Site K,Supplementary school,Mixed/Other
+1507,Site L,No formal Jewish education,Sephardi/Mizrahi
+1508,Site C,Supplementary school,Mixed/Other
+1509,Site H,Day school alum,Ashkenazi
+1510,Site A,Supplementary school,Ashkenazi
+1511,Site L,Day school alum,Ashkenazi
+1512,Site B,Supplementary school,Ashkenazi
+1513,Site J,Jew by choice,Ashkenazi
+1514,Site J,Day school alum,Ashkenazi
+1515,Site F,No formal Jewish education,Sephardi/Mizrahi
+1516,Site K,Jew by choice,Ashkenazi
+1517,Site A,Jew by choice,Ashkenazi
+1518,Site K,Day school alum,Mixed/Other
+1519,Site E,Day school alum,Mixed/Other
+1520,Site J,Day school alum,Ashkenazi
+1521,Site B,Supplementary school,Sephardi/Mizrahi
+1522,Site K,Supplementary school,Sephardi/Mizrahi
+1523,Site B,No formal Jewish education,Ashkenazi
+1524,Site L,Day school alum,Ashkenazi
+1525,Site D,Supplementary school,Ashkenazi
+1526,Site G,No formal Jewish education,Sephardi/Mizrahi
+1527,Site I,No formal Jewish education,Sephardi/Mizrahi
+1528,Site H,Supplementary school,Ashkenazi
+1529,Site G,Day school alum,Ashkenazi
+1530,Site L,Supplementary school,Mixed/Other
+1531,Site H,Day school alum,Ashkenazi
+1532,Site G,Day school alum,Sephardi/Mizrahi
+1533,Site A,No formal Jewish education,Mixed/Other
+1534,Site C,Day school alum,Ashkenazi
+1535,Site F,No formal Jewish education,Ashkenazi
+1536,Site L,Day school alum,Ashkenazi
+1537,Site G,Day school alum,Ashkenazi
+1538,Site A,Day school alum,Ashkenazi
+1539,Site C,Day school alum,Sephardi/Mizrahi
+1540,Site H,Supplementary school,Ashkenazi
+1541,Site B,Supplementary school,Ashkenazi
+1542,Site L,No formal Jewish education,Ashkenazi
+1543,Site C,Supplementary school,Mixed/Other
+1544,Site I,Supplementary school,Ashkenazi
+1545,Site J,Supplementary school,Ashkenazi
+1546,Site H,Day school alum,Sephardi/Mizrahi
+1547,Site G,No formal Jewish education,Ashkenazi
+1548,Site F,Supplementary school,Ashkenazi
+1549,Site C,Supplementary school,Ashkenazi
+1550,Site D,Day school alum,Ashkenazi
+1551,Site F,No formal Jewish education,Mixed/Other
+1552,Site G,Jew by choice,Ashkenazi
+1553,Site K,No formal Jewish education,Ashkenazi
+1554,Site I,Day school alum,Ashkenazi
+1555,Site L,Supplementary school,Ashkenazi
+1556,Site G,Day school alum,Mixed/Other
+1557,Site F,Supplementary school,Mixed/Other
+1558,Site J,Day school alum,Ashkenazi
+1559,Site F,Day school alum,Ashkenazi
+1560,Site L,Supplementary school,Mixed/Other
+1561,Site G,No formal Jewish education,Sephardi/Mizrahi
+1562,Site H,No formal Jewish education,Ashkenazi
+1563,Site L,No formal Jewish education,Ashkenazi
+1564,Site I,Day school alum,Ashkenazi
+1565,Site E,Supplementary school,Ashkenazi
+1566,Site K,Jew by choice,Ashkenazi
+1567,Site L,Day school alum,Ashkenazi
+1568,Site G,Day school alum,Ashkenazi
+1569,Site K,Day school alum,Mixed/Other
+1570,Site D,Supplementary school,Ashkenazi
+1571,Site F,Jew by choice,Ashkenazi
+1572,Site J,Jew by choice,Mixed/Other
+1573,Site C,Day school alum,Ashkenazi
+1574,Site J,Supplementary school,Ashkenazi
+1575,Site L,Supplementary school,Ashkenazi
+1576,Site L,No formal Jewish education,Sephardi/Mizrahi
+1577,Site B,Jew by choice,Sephardi/Mizrahi
+1578,Site A,No formal Jewish education,Ashkenazi
+1579,Site E,Supplementary school,Ashkenazi
+1580,Site G,Day school alum,Ashkenazi
+1581,Site G,Jew by choice,Sephardi/Mizrahi
+1582,Site A,Jew by choice,Ashkenazi
+1583,Site H,No formal Jewish education,Mixed/Other
+1584,Site F,Jew by choice,Ashkenazi
+1585,Site E,Day school alum,Ashkenazi
+1586,Site F,Supplementary school,Ashkenazi
+1587,Site G,Jew by choice,Ashkenazi
+1588,Site C,Day school alum,Ashkenazi
+1589,Site J,Supplementary school,Ashkenazi
+1590,Site L,Day school alum,Ashkenazi
+1591,Site E,Day school alum,Ashkenazi
+1592,Site I,Supplementary school,Ashkenazi
+1593,Site A,No formal Jewish education,Mixed/Other
+1594,Site E,No formal Jewish education,Ashkenazi
+1595,Site G,Day school alum,Sephardi/Mizrahi
+1596,Site J,Day school alum,Sephardi/Mizrahi
+1597,Site D,No formal Jewish education,Sephardi/Mizrahi
+1598,Site C,No formal Jewish education,Ashkenazi
+1599,Site K,Day school alum,Sephardi/Mizrahi
+1600,Site D,No formal Jewish education,Sephardi/Mizrahi
+1601,Site C,No formal Jewish education,Ashkenazi
+1602,Site J,Supplementary school,Ashkenazi
+1603,Site B,Supplementary school,Ashkenazi
+1604,Site I,Day school alum,Ashkenazi
+1605,Site F,Day school alum,Mixed/Other
+1606,Site J,Day school alum,Ashkenazi
+1607,Site K,Supplementary school,Ashkenazi
+1608,Site E,No formal Jewish education,Ashkenazi
+1609,Site C,Jew by choice,Mixed/Other
+1610,Site C,Jew by choice,Mixed/Other
+1611,Site I,Day school alum,Ashkenazi
+1612,Site F,No formal Jewish education,Mixed/Other
+1613,Site J,Day school alum,Ashkenazi
+1614,Site I,Day school alum,Ashkenazi
+1615,Site L,Day school alum,Mixed/Other
+1616,Site K,Day school alum,Ashkenazi
+1617,Site K,No formal Jewish education,Ashkenazi
+1618,Site K,Supplementary school,Mixed/Other
+1619,Site K,Day school alum,Ashkenazi
+1620,Site L,Supplementary school,Ashkenazi
+1621,Site E,Jew by choice,Ashkenazi
+1622,Site D,Day school alum,Ashkenazi
+1623,Site H,No formal Jewish education,Ashkenazi
+1624,Site K,No formal Jewish education,Ashkenazi
+1625,Site C,Supplementary school,Ashkenazi
+1626,Site L,No formal Jewish education,Ashkenazi
+1627,Site D,Supplementary school,Mixed/Other
+1628,Site D,No formal Jewish education,Mixed/Other
+1629,Site E,Supplementary school,Ashkenazi
+1630,Site A,Supplementary school,Ashkenazi
+1631,Site E,Day school alum,Ashkenazi
+1632,Site B,Day school alum,Sephardi/Mizrahi
+1633,Site J,Jew by choice,Sephardi/Mizrahi
+1634,Site J,Supplementary school,Ashkenazi
+1635,Site H,Supplementary school,Mixed/Other
+1636,Site J,Day school alum,Ashkenazi
+1637,Site B,Supplementary school,Ashkenazi
+1638,Site D,Day school alum,Ashkenazi
+1639,Site K,Supplementary school,Ashkenazi
+1640,Site L,Jew by choice,Sephardi/Mizrahi
+1641,Site D,No formal Jewish education,Sephardi/Mizrahi
+1642,Site C,Supplementary school,Sephardi/Mizrahi
+1643,Site B,Supplementary school,Sephardi/Mizrahi
+1644,Site I,Day school alum,Mixed/Other
+1645,Site H,No formal Jewish education,Ashkenazi
+1646,Site C,Day school alum,Ashkenazi
+1647,Site H,No formal Jewish education,Ashkenazi
+1648,Site J,Jew by choice,Sephardi/Mizrahi
+1649,Site D,No formal Jewish education,Ashkenazi
+1650,Site A,Day school alum,Ashkenazi
+1651,Site C,Supplementary school,Sephardi/Mizrahi
+1652,Site H,Day school alum,Ashkenazi
+1653,Site G,Supplementary school,Mixed/Other
+1654,Site E,Day school alum,Ashkenazi
+1655,Site G,Supplementary school,Ashkenazi
+1656,Site H,Day school alum,Ashkenazi
+1657,Site L,Day school alum,Ashkenazi
+1658,Site K,Jew by choice,Ashkenazi
+1659,Site I,Day school alum,Sephardi/Mizrahi
+1660,Site D,Jew by choice,Ashkenazi
+1661,Site E,Day school alum,Ashkenazi
+1662,Site L,Supplementary school,Ashkenazi
+1663,Site D,Supplementary school,Sephardi/Mizrahi
+1664,Site F,No formal Jewish education,Mixed/Other
+1665,Site L,Jew by choice,Sephardi/Mizrahi
+1666,Site E,Supplementary school,Sephardi/Mizrahi
+1667,Site J,No formal Jewish education,Ashkenazi
+1668,Site C,Day school alum,Mixed/Other
+1669,Site E,Day school alum,Ashkenazi
+1670,Site A,Day school alum,Mixed/Other
+1671,Site K,Supplementary school,Mixed/Other
+1672,Site A,Supplementary school,Mixed/Other
+1673,Site J,Supplementary school,Ashkenazi
+1674,Site K,Supplementary school,Ashkenazi
+1675,Site B,Day school alum,Sephardi/Mizrahi
+1676,Site A,Supplementary school,Ashkenazi
+1677,Site L,Day school alum,Sephardi/Mizrahi
+1678,Site H,Jew by choice,Ashkenazi
+1679,Site G,Day school alum,Ashkenazi
+1680,Site H,Day school alum,Ashkenazi
+1681,Site J,Day school alum,Ashkenazi
+1682,Site H,No formal Jewish education,Ashkenazi
+1683,Site J,Day school alum,Ashkenazi
+1684,Site F,Supplementary school,Ashkenazi
+1685,Site A,No formal Jewish education,Ashkenazi
+1686,Site A,Day school alum,Sephardi/Mizrahi
+1687,Site J,No formal Jewish education,Sephardi/Mizrahi
+1688,Site C,Jew by choice,Ashkenazi
+1689,Site B,Day school alum,Ashkenazi
+1690,Site I,Supplementary school,Sephardi/Mizrahi
+1691,Site B,Supplementary school,Mixed/Other
+1692,Site K,Day school alum,Sephardi/Mizrahi
+1693,Site D,No formal Jewish education,Ashkenazi
+1694,Site F,Jew by choice,Mixed/Other
+1695,Site F,Supplementary school,Ashkenazi
+1696,Site E,No formal Jewish education,Ashkenazi
+1697,Site H,Day school alum,Sephardi/Mizrahi
+1698,Site K,No formal Jewish education,Ashkenazi
+1699,Site C,Day school alum,Mixed/Other
+1700,Site A,Supplementary school,Ashkenazi
+1701,Site I,Jew by choice,Ashkenazi
+1702,Site H,Day school alum,Ashkenazi
+1703,Site F,No formal Jewish education,Ashkenazi
+1704,Site L,Day school alum,Ashkenazi
+1705,Site E,No formal Jewish education,Sephardi/Mizrahi
+1706,Site F,Day school alum,Mixed/Other
+1707,Site K,Day school alum,Mixed/Other
+1708,Site D,Day school alum,Ashkenazi
+1709,Site L,No formal Jewish education,Ashkenazi
+1710,Site E,Supplementary school,Ashkenazi
+1711,Site I,Day school alum,Ashkenazi
+1712,Site G,No formal Jewish education,Ashkenazi
+1713,Site J,No formal Jewish education,Ashkenazi
+1714,Site K,Day school alum,Ashkenazi
+1715,Site B,Supplementary school,Ashkenazi
+1716,Site I,Supplementary school,Sephardi/Mizrahi
+1717,Site F,Jew by choice,Ashkenazi
+1718,Site E,No formal Jewish education,Mixed/Other
+1719,Site J,Supplementary school,Ashkenazi
+1720,Site E,Supplementary school,Mixed/Other
+1721,Site B,Supplementary school,Ashkenazi
+1722,Site H,Day school alum,Sephardi/Mizrahi
+1723,Site L,No formal Jewish education,Sephardi/Mizrahi
+1724,Site H,No formal Jewish education,Ashkenazi
+1725,Site D,Day school alum,Mixed/Other
+1726,Site B,No formal Jewish education,Ashkenazi
+1727,Site D,Jew by choice,Sephardi/Mizrahi
+1728,Site G,Supplementary school,Ashkenazi
+1729,Site D,Day school alum,Mixed/Other
+1730,Site I,Day school alum,Ashkenazi
+1731,Site E,No formal Jewish education,Sephardi/Mizrahi
+1732,Site B,Day school alum,Ashkenazi
+1733,Site H,No formal Jewish education,Ashkenazi
+1734,Site J,Day school alum,Sephardi/Mizrahi
+1735,Site K,Day school alum,Ashkenazi
+1736,Site B,Jew by choice,Ashkenazi
+1737,Site J,No formal Jewish education,Ashkenazi
+1738,Site B,Supplementary school,Sephardi/Mizrahi
+1739,Site L,Day school alum,Ashkenazi
+1740,Site G,No formal Jewish education,Ashkenazi
+1741,Site B,Supplementary school,Mixed/Other
+1742,Site J,No formal Jewish education,Ashkenazi
+1743,Site J,Supplementary school,Ashkenazi
+1744,Site H,Supplementary school,Sephardi/Mizrahi
+1745,Site F,Supplementary school,Sephardi/Mizrahi
+1746,Site H,Day school alum,Ashkenazi
+1747,Site J,Day school alum,Sephardi/Mizrahi
+1748,Site B,Supplementary school,Ashkenazi
+1749,Site A,No formal Jewish education,Ashkenazi
+1750,Site G,Jew by choice,Ashkenazi
+1751,Site K,No formal Jewish education,Ashkenazi
+1752,Site G,Day school alum,Sephardi/Mizrahi
+1753,Site A,No formal Jewish education,Mixed/Other
+1754,Site A,Day school alum,Ashkenazi
+1755,Site H,Jew by choice,Ashkenazi
+1756,Site J,Day school alum,Sephardi/Mizrahi
+1757,Site G,Supplementary school,Sephardi/Mizrahi
+1758,Site C,Day school alum,Ashkenazi
+1759,Site D,Supplementary school,Ashkenazi
+1760,Site F,Jew by choice,Ashkenazi
+1761,Site B,No formal Jewish education,Mixed/Other
+1762,Site F,Supplementary school,Sephardi/Mizrahi
+1763,Site B,Day school alum,Mixed/Other
+1764,Site I,Supplementary school,Ashkenazi
+1765,Site I,No formal Jewish education,Sephardi/Mizrahi
+1766,Site K,Jew by choice,Mixed/Other
+1767,Site C,No formal Jewish education,Ashkenazi
+1768,Site J,Jew by choice,Mixed/Other
+1769,Site J,No formal Jewish education,Ashkenazi
+1770,Site C,Supplementary school,Ashkenazi
+1771,Site K,Jew by choice,Ashkenazi
+1772,Site C,Day school alum,Ashkenazi
+1773,Site D,Supplementary school,Ashkenazi
+1774,Site F,Supplementary school,Sephardi/Mizrahi
+1775,Site J,Supplementary school,Sephardi/Mizrahi
+1776,Site E,No formal Jewish education,Mixed/Other
+1777,Site J,Supplementary school,Ashkenazi
+1778,Site I,Day school alum,Sephardi/Mizrahi
+1779,Site G,No formal Jewish education,Sephardi/Mizrahi
+1780,Site G,No formal Jewish education,Mixed/Other
+1781,Site F,Day school alum,Ashkenazi
+1782,Site F,No formal Jewish education,Ashkenazi
+1783,Site D,Day school alum,Ashkenazi
+1784,Site H,Supplementary school,Ashkenazi
+1785,Site A,Supplementary school,Ashkenazi
+1786,Site E,Day school alum,Ashkenazi
+1787,Site F,Supplementary school,Sephardi/Mizrahi
+1788,Site K,Day school alum,Mixed/Other
+1789,Site K,No formal Jewish education,Ashkenazi
+1790,Site I,Day school alum,Ashkenazi
+1791,Site C,Day school alum,Ashkenazi
+1792,Site J,Day school alum,Mixed/Other
+1793,Site J,Supplementary school,Mixed/Other
+1794,Site L,Jew by choice,Ashkenazi
+1795,Site H,Supplementary school,Ashkenazi
+1796,Site I,Jew by choice,Ashkenazi
+1797,Site D,Supplementary school,Sephardi/Mizrahi
+1798,Site H,No formal Jewish education,Sephardi/Mizrahi
+1799,Site G,Supplementary school,Ashkenazi
+1800,Site J,No formal Jewish education,Ashkenazi
+1801,Site A,Day school alum,Ashkenazi
+1802,Site H,Supplementary school,Mixed/Other
+1803,Site H,Day school alum,Ashkenazi
+1804,Site L,Day school alum,Ashkenazi
+1805,Site L,Supplementary school,Mixed/Other
+1806,Site E,Day school alum,Ashkenazi
+1807,Site G,Jew by choice,Ashkenazi
+1808,Site E,Day school alum,Ashkenazi
+1809,Site A,Day school alum,Mixed/Other
+1810,Site B,Day school alum,Ashkenazi
+1811,Site B,Supplementary school,Mixed/Other
+1812,Site L,Supplementary school,Sephardi/Mizrahi
+1813,Site E,Day school alum,Ashkenazi
+1814,Site A,Day school alum,Ashkenazi
+1815,Site D,Supplementary school,Ashkenazi
+1816,Site K,Day school alum,Ashkenazi
+1817,Site I,Supplementary school,Ashkenazi
+1818,Site E,No formal Jewish education,Mixed/Other
+1819,Site E,No formal Jewish education,Ashkenazi
+1820,Site L,Supplementary school,Mixed/Other
+1821,Site F,Supplementary school,Ashkenazi
+1822,Site B,Supplementary school,Mixed/Other
+1823,Site I,Day school alum,Ashkenazi
+1824,Site C,Jew by choice,Ashkenazi
+1825,Site H,Day school alum,Sephardi/Mizrahi
+1826,Site J,No formal Jewish education,Ashkenazi
+1827,Site G,Day school alum,Ashkenazi
+1828,Site E,No formal Jewish education,Mixed/Other
+1829,Site H,Jew by choice,Sephardi/Mizrahi
+1830,Site F,Supplementary school,Ashkenazi
+1831,Site H,No formal Jewish education,Ashkenazi
+1832,Site C,No formal Jewish education,Ashkenazi
+1833,Site J,Day school alum,Sephardi/Mizrahi
+1834,Site B,Day school alum,Ashkenazi
+1835,Site D,Jew by choice,Ashkenazi
+1836,Site K,No formal Jewish education,Ashkenazi
+1837,Site G,No formal Jewish education,Ashkenazi
+1838,Site H,Day school alum,Ashkenazi
+1839,Site I,No formal Jewish education,Ashkenazi
+1840,Site J,No formal Jewish education,Ashkenazi
+1841,Site A,No formal Jewish education,Sephardi/Mizrahi
+1842,Site E,Jew by choice,Sephardi/Mizrahi
+1843,Site I,Jew by choice,Ashkenazi
+1844,Site F,Jew by choice,Ashkenazi
+1845,Site F,Supplementary school,Mixed/Other
+1846,Site K,Day school alum,Ashkenazi
+1847,Site L,Supplementary school,Ashkenazi
+1848,Site K,Day school alum,Ashkenazi
+1849,Site A,Supplementary school,Mixed/Other
+1850,Site H,Day school alum,Mixed/Other
+1851,Site B,Day school alum,Ashkenazi
+1852,Site I,Jew by choice,Ashkenazi
+1853,Site C,Supplementary school,Mixed/Other
+1854,Site A,No formal Jewish education,Ashkenazi
+1855,Site H,Supplementary school,Mixed/Other
+1856,Site E,Supplementary school,Sephardi/Mizrahi
+1857,Site L,Day school alum,Sephardi/Mizrahi
+1858,Site G,No formal Jewish education,Mixed/Other
+1859,Site B,Day school alum,Mixed/Other
+1860,Site F,Jew by choice,Mixed/Other
+1861,Site K,No formal Jewish education,Ashkenazi
+1862,Site D,Supplementary school,Sephardi/Mizrahi
+1863,Site I,No formal Jewish education,Ashkenazi
+1864,Site I,Day school alum,Mixed/Other
+1865,Site D,Supplementary school,Ashkenazi
+1866,Site C,No formal Jewish education,Ashkenazi
+1867,Site I,Day school alum,Ashkenazi
+1868,Site K,Supplementary school,Ashkenazi
+1869,Site E,Jew by choice,Ashkenazi
+1870,Site C,Supplementary school,Mixed/Other
+1871,Site G,Day school alum,Ashkenazi
+1872,Site I,Supplementary school,Ashkenazi
+1873,Site H,Day school alum,Ashkenazi
+1874,Site F,Day school alum,Ashkenazi
+1875,Site C,Jew by choice,Sephardi/Mizrahi
+1876,Site I,Supplementary school,Sephardi/Mizrahi
+1877,Site G,Supplementary school,Ashkenazi
+1878,Site E,Day school alum,Ashkenazi
+1879,Site H,Supplementary school,Ashkenazi
+1880,Site E,Day school alum,Ashkenazi
+1881,Site C,Day school alum,Ashkenazi
+1882,Site H,Supplementary school,Ashkenazi
+1883,Site D,Jew by choice,Ashkenazi
+1884,Site L,Day school alum,Sephardi/Mizrahi
+1885,Site D,Supplementary school,Mixed/Other
+1886,Site I,Supplementary school,Ashkenazi
+1887,Site C,Supplementary school,Sephardi/Mizrahi
+1888,Site A,Jew by choice,Ashkenazi
+1889,Site L,Day school alum,Ashkenazi
+1890,Site A,Supplementary school,Sephardi/Mizrahi
+1891,Site A,No formal Jewish education,Ashkenazi
+1892,Site C,Supplementary school,Ashkenazi
+1893,Site A,Day school alum,Ashkenazi
+1894,Site E,Day school alum,Sephardi/Mizrahi
+1895,Site J,Supplementary school,Ashkenazi
+1896,Site B,Supplementary school,Sephardi/Mizrahi
+1897,Site L,Supplementary school,Ashkenazi
+1898,Site L,Supplementary school,Ashkenazi
+1899,Site E,Day school alum,Ashkenazi
+1900,Site D,Supplementary school,Sephardi/Mizrahi
+1901,Site B,Supplementary school,Ashkenazi
+1902,Site F,Jew by choice,Sephardi/Mizrahi
+1903,Site G,No formal Jewish education,Ashkenazi
+1904,Site B,Day school alum,Ashkenazi
+1905,Site L,No formal Jewish education,Ashkenazi
+1906,Site D,Supplementary school,Ashkenazi
+1907,Site H,Day school alum,Ashkenazi
+1908,Site G,Supplementary school,Mixed/Other
+1909,Site I,Supplementary school,Sephardi/Mizrahi
+1910,Site F,Day school alum,Mixed/Other
+1911,Site K,No formal Jewish education,Ashkenazi
+1912,Site B,Supplementary school,Ashkenazi
+1913,Site H,Jew by choice,Ashkenazi
+1914,Site I,No formal Jewish education,Ashkenazi
+1915,Site J,Jew by choice,Ashkenazi
+1916,Site L,Supplementary school,Ashkenazi
+1917,Site L,Supplementary school,Ashkenazi
+1918,Site C,Jew by choice,Mixed/Other
+1919,Site E,No formal Jewish education,Ashkenazi
+1920,Site C,Day school alum,Mixed/Other
+1921,Site B,Supplementary school,Ashkenazi
+1922,Site J,No formal Jewish education,Ashkenazi
+1923,Site L,Supplementary school,Ashkenazi
+1924,Site F,Day school alum,Ashkenazi
+1925,Site K,Jew by choice,Ashkenazi
+1926,Site A,Supplementary school,Ashkenazi
+1927,Site J,Day school alum,Ashkenazi
+1928,Site A,No formal Jewish education,Sephardi/Mizrahi
+1929,Site H,No formal Jewish education,Mixed/Other
+1930,Site L,Supplementary school,Ashkenazi
+1931,Site E,No formal Jewish education,Sephardi/Mizrahi
+1932,Site I,Day school alum,Ashkenazi
+1933,Site J,No formal Jewish education,Ashkenazi
+1934,Site G,Supplementary school,Mixed/Other
+1935,Site F,Day school alum,Ashkenazi
+1936,Site B,Day school alum,Ashkenazi
+1937,Site I,Supplementary school,Ashkenazi
+1938,Site K,Day school alum,Mixed/Other
+1939,Site E,Supplementary school,Ashkenazi
+1940,Site E,Supplementary school,Ashkenazi
+1941,Site C,No formal Jewish education,Ashkenazi
+1942,Site D,Supplementary school,Mixed/Other
+1943,Site H,Supplementary school,Ashkenazi
+1944,Site J,Supplementary school,Ashkenazi
+1945,Site L,No formal Jewish education,Ashkenazi
+1946,Site J,Supplementary school,Ashkenazi
+1947,Site G,Supplementary school,Sephardi/Mizrahi
+1948,Site A,Supplementary school,Sephardi/Mizrahi
+1949,Site C,Day school alum,Ashkenazi
+1950,Site G,Jew by choice,Mixed/Other
+1951,Site H,Jew by choice,Ashkenazi
+1952,Site E,Day school alum,Mixed/Other
+1953,Site H,No formal Jewish education,Mixed/Other
+1954,Site L,Day school alum,Ashkenazi
+1955,Site I,Supplementary school,Ashkenazi
+1956,Site D,Jew by choice,Ashkenazi
+1957,Site L,No formal Jewish education,Mixed/Other
+1958,Site D,Supplementary school,Mixed/Other
+1959,Site B,Supplementary school,Ashkenazi
+1960,Site H,Jew by choice,Sephardi/Mizrahi
+1961,Site I,Supplementary school,Ashkenazi
+1962,Site K,Supplementary school,Sephardi/Mizrahi
+1963,Site B,Supplementary school,Ashkenazi
+1964,Site H,No formal Jewish education,Ashkenazi
+1965,Site L,Day school alum,Ashkenazi
+1966,Site G,Day school alum,Sephardi/Mizrahi
+1967,Site K,Supplementary school,Mixed/Other
+1968,Site B,Day school alum,Sephardi/Mizrahi
+1969,Site A,Supplementary school,Mixed/Other
+1970,Site D,No formal Jewish education,Ashkenazi
+1971,Site K,Day school alum,Ashkenazi
+1972,Site J,Day school alum,Sephardi/Mizrahi
+1973,Site I,No formal Jewish education,Sephardi/Mizrahi
+1974,Site B,Supplementary school,Ashkenazi
+1975,Site L,Supplementary school,Ashkenazi
+1976,Site L,Jew by choice,Ashkenazi
+1977,Site E,Supplementary school,Sephardi/Mizrahi
+1978,Site L,Day school alum,Ashkenazi
+1979,Site C,Day school alum,Ashkenazi
+1980,Site H,Supplementary school,Sephardi/Mizrahi
+1981,Site G,Supplementary school,Ashkenazi
+1982,Site D,Day school alum,Ashkenazi
+1983,Site C,Day school alum,Ashkenazi
+1984,Site L,Day school alum,Sephardi/Mizrahi
+1985,Site K,Jew by choice,Sephardi/Mizrahi
+1986,Site J,No formal Jewish education,Ashkenazi
+1987,Site E,Jew by choice,Ashkenazi
+1988,Site I,No formal Jewish education,Ashkenazi
+1989,Site L,No formal Jewish education,Ashkenazi
+1990,Site B,Jew by choice,Ashkenazi
+1991,Site J,No formal Jewish education,Ashkenazi
+1992,Site H,Day school alum,Sephardi/Mizrahi
+1993,Site F,Day school alum,Sephardi/Mizrahi
+1994,Site J,No formal Jewish education,Ashkenazi
+1995,Site H,Jew by choice,Ashkenazi
+1996,Site C,Day school alum,Sephardi/Mizrahi
+1997,Site I,Supplementary school,Ashkenazi
+1998,Site D,Day school alum,Ashkenazi
+1999,Site E,Supplementary school,Sephardi/Mizrahi
+2000,Site F,Day school alum,Ashkenazi
+2001,Site G,Day school alum,Ashkenazi
+2002,Site J,No formal Jewish education,Ashkenazi
+2003,Site D,Supplementary school,Ashkenazi
+2004,Site B,No formal Jewish education,Mixed/Other
+2005,Site I,Supplementary school,Ashkenazi
+2006,Site I,No formal Jewish education,Ashkenazi
+2007,Site B,Day school alum,Ashkenazi
+2008,Site G,Day school alum,Ashkenazi
+2009,Site F,Day school alum,Ashkenazi
+2010,Site I,Day school alum,Ashkenazi
+2011,Site A,No formal Jewish education,Mixed/Other
+2012,Site B,Jew by choice,Ashkenazi
+2013,Site B,Supplementary school,Ashkenazi
+2014,Site L,Day school alum,Mixed/Other
+2015,Site I,Day school alum,Sephardi/Mizrahi
+2016,Site B,No formal Jewish education,Ashkenazi
+2017,Site A,Day school alum,Sephardi/Mizrahi
+2018,Site J,No formal Jewish education,Sephardi/Mizrahi
+2019,Site F,Day school alum,Ashkenazi
+2020,Site A,No formal Jewish education,Ashkenazi
+2021,Site H,Supplementary school,Ashkenazi
+2022,Site I,Supplementary school,Sephardi/Mizrahi
+2023,Site E,Day school alum,Ashkenazi
+2024,Site D,Supplementary school,Mixed/Other
+2025,Site B,No formal Jewish education,Ashkenazi
+2026,Site E,Day school alum,Ashkenazi
+2027,Site J,Day school alum,Ashkenazi
+2028,Site K,No formal Jewish education,Ashkenazi
+2029,Site C,Day school alum,Ashkenazi
+2030,Site E,No formal Jewish education,Mixed/Other
+2031,Site F,Supplementary school,Ashkenazi
+2032,Site G,No formal Jewish education,Ashkenazi
+2033,Site E,Jew by choice,Mixed/Other
+2034,Site H,Day school alum,Ashkenazi
+2035,Site H,Jew by choice,Ashkenazi
+2036,Site A,Jew by choice,Mixed/Other
+2037,Site A,Supplementary school,Ashkenazi
+2038,Site I,Day school alum,Ashkenazi
+2039,Site J,No formal Jewish education,Mixed/Other
+2040,Site L,Supplementary school,Ashkenazi
+2041,Site G,Day school alum,Ashkenazi
+2042,Site E,Day school alum,Ashkenazi
+2043,Site C,Supplementary school,Ashkenazi
+2044,Site K,Day school alum,Ashkenazi
+2045,Site B,Supplementary school,Ashkenazi
+2046,Site C,Day school alum,Ashkenazi
+2047,Site F,No formal Jewish education,Mixed/Other
+2048,Site G,Supplementary school,Mixed/Other
+2049,Site G,Day school alum,Ashkenazi
+2050,Site C,Supplementary school,Ashkenazi
+2051,Site C,Day school alum,Ashkenazi
+2052,Site C,Day school alum,Ashkenazi
+2053,Site D,Supplementary school,Ashkenazi
+2054,Site H,Day school alum,Ashkenazi
+2055,Site C,Supplementary school,Ashkenazi
+2056,Site A,Supplementary school,Mixed/Other
+2057,Site H,Supplementary school,Ashkenazi
+2058,Site L,Supplementary school,Ashkenazi
+2059,Site I,No formal Jewish education,Ashkenazi
+2060,Site I,Jew by choice,Sephardi/Mizrahi
+2061,Site E,Day school alum,Ashkenazi
+2062,Site D,Supplementary school,Ashkenazi
+2063,Site H,Day school alum,Sephardi/Mizrahi
+2064,Site H,Supplementary school,Ashkenazi
+2065,Site J,Supplementary school,Mixed/Other
+2066,Site A,Day school alum,Mixed/Other
+2067,Site C,Jew by choice,Ashkenazi
+2068,Site H,Supplementary school,Ashkenazi
+2069,Site K,Supplementary school,Ashkenazi
+2070,Site K,No formal Jewish education,Mixed/Other
+2071,Site I,Supplementary school,Ashkenazi
+2072,Site J,No formal Jewish education,Ashkenazi
+2073,Site L,Day school alum,Mixed/Other
+2074,Site B,Day school alum,Mixed/Other
+2075,Site J,Day school alum,Sephardi/Mizrahi
+2076,Site B,Supplementary school,Ashkenazi
+2077,Site F,Supplementary school,Ashkenazi
+2078,Site H,Day school alum,Mixed/Other
+2079,Site E,Day school alum,Ashkenazi
+2080,Site D,Supplementary school,Mixed/Other
+2081,Site C,Jew by choice,Sephardi/Mizrahi
+2082,Site L,Day school alum,Ashkenazi
+2083,Site A,Supplementary school,Ashkenazi
+2084,Site G,No formal Jewish education,Ashkenazi
+2085,Site B,No formal Jewish education,Sephardi/Mizrahi
+2086,Site G,Supplementary school,Mixed/Other
+2087,Site I,No formal Jewish education,Ashkenazi
+2088,Site J,Supplementary school,Sephardi/Mizrahi
+2089,Site C,No formal Jewish education,Ashkenazi
+2090,Site K,Day school alum,Mixed/Other
+2091,Site D,Day school alum,Ashkenazi
+2092,Site F,Supplementary school,Ashkenazi
+2093,Site K,No formal Jewish education,Sephardi/Mizrahi
+2094,Site G,Jew by choice,Sephardi/Mizrahi
+2095,Site K,Supplementary school,Ashkenazi
+2096,Site A,Supplementary school,Ashkenazi
+2097,Site K,Jew by choice,Ashkenazi
+2098,Site L,Jew by choice,Sephardi/Mizrahi
+2099,Site B,Supplementary school,Ashkenazi
+2100,Site K,Day school alum,Ashkenazi
+2101,Site G,Day school alum,Ashkenazi
+2102,Site A,Supplementary school,Ashkenazi
+2103,Site I,Day school alum,Ashkenazi
+2104,Site E,Day school alum,Sephardi/Mizrahi
+2105,Site C,Supplementary school,Ashkenazi
+2106,Site K,Supplementary school,Ashkenazi
+2107,Site D,Day school alum,Ashkenazi
+2108,Site H,Supplementary school,Sephardi/Mizrahi
+2109,Site D,Day school alum,Sephardi/Mizrahi
+2110,Site D,Jew by choice,Ashkenazi
+2111,Site G,Day school alum,Mixed/Other
+2112,Site E,Day school alum,Ashkenazi
+2113,Site G,No formal Jewish education,Ashkenazi
+2114,Site H,Supplementary school,Ashkenazi
+2115,Site G,Day school alum,Sephardi/Mizrahi
+2116,Site I,No formal Jewish education,Ashkenazi
+2117,Site J,Jew by choice,Sephardi/Mizrahi
+2118,Site B,Day school alum,Sephardi/Mizrahi
+2119,Site B,Jew by choice,Ashkenazi
+2120,Site F,Supplementary school,Sephardi/Mizrahi
+2121,Site I,No formal Jewish education,Sephardi/Mizrahi
+2122,Site K,No formal Jewish education,Ashkenazi
+2123,Site F,Day school alum,Sephardi/Mizrahi
+2124,Site K,Supplementary school,Ashkenazi
+2125,Site C,Supplementary school,Ashkenazi
+2126,Site I,Supplementary school,Ashkenazi
+2127,Site I,Day school alum,Ashkenazi
+2128,Site J,Day school alum,Ashkenazi
+2129,Site A,Day school alum,Sephardi/Mizrahi
+2130,Site I,Day school alum,Ashkenazi
+2131,Site G,No formal Jewish education,Ashkenazi
+2132,Site K,Supplementary school,Sephardi/Mizrahi
+2133,Site K,Day school alum,Mixed/Other
+2134,Site E,Day school alum,Ashkenazi
+2135,Site G,Supplementary school,Ashkenazi
+2136,Site A,No formal Jewish education,Ashkenazi
+2137,Site B,Day school alum,Mixed/Other
+2138,Site B,Supplementary school,Sephardi/Mizrahi
+2139,Site H,Supplementary school,Ashkenazi
+2140,Site H,No formal Jewish education,Mixed/Other
+2141,Site L,Day school alum,Ashkenazi
+2142,Site A,Supplementary school,Ashkenazi
+2143,Site K,Supplementary school,Mixed/Other
+2144,Site K,Supplementary school,Sephardi/Mizrahi
+2145,Site B,No formal Jewish education,Ashkenazi
+2146,Site C,Supplementary school,Ashkenazi
+2147,Site J,Supplementary school,Ashkenazi
+2148,Site J,Supplementary school,Ashkenazi
+2149,Site J,Jew by choice,Ashkenazi
+2150,Site E,Day school alum,Ashkenazi
+2151,Site J,No formal Jewish education,Ashkenazi
+2152,Site B,Supplementary school,Mixed/Other
+2153,Site L,Day school alum,Ashkenazi
+2154,Site E,No formal Jewish education,Ashkenazi
+2155,Site C,No formal Jewish education,Ashkenazi
+2156,Site A,Supplementary school,Ashkenazi
+2157,Site I,Jew by choice,Ashkenazi
+2158,Site C,Day school alum,Ashkenazi
+2159,Site A,Day school alum,Ashkenazi
+2160,Site B,Supplementary school,Ashkenazi
+2161,Site F,Supplementary school,Ashkenazi
+2162,Site L,Day school alum,Ashkenazi
+2163,Site H,No formal Jewish education,Ashkenazi
+2164,Site F,No formal Jewish education,Ashkenazi
+2165,Site G,Supplementary school,Ashkenazi
+2166,Site G,Day school alum,Ashkenazi
+2167,Site B,Day school alum,Mixed/Other
+2168,Site A,No formal Jewish education,Mixed/Other
+2169,Site B,Jew by choice,Ashkenazi
+2170,Site A,No formal Jewish education,Mixed/Other
+2171,Site I,Supplementary school,Ashkenazi
+2172,Site H,Day school alum,Ashkenazi
+2173,Site I,Supplementary school,Ashkenazi
+2174,Site E,Day school alum,Ashkenazi
+2175,Site G,Jew by choice,Ashkenazi
+2176,Site D,Day school alum,Ashkenazi
+2177,Site H,Day school alum,Mixed/Other
+2178,Site B,Day school alum,Mixed/Other
+2179,Site A,Supplementary school,Sephardi/Mizrahi
+2180,Site J,Supplementary school,Sephardi/Mizrahi
+2181,Site C,Supplementary school,Ashkenazi
+2182,Site L,Day school alum,Ashkenazi
+2183,Site D,Day school alum,Ashkenazi
+2184,Site E,Supplementary school,Ashkenazi
+2185,Site J,Day school alum,Ashkenazi
+2186,Site E,Jew by choice,Ashkenazi
+2187,Site C,Jew by choice,Ashkenazi
+2188,Site D,Supplementary school,Ashkenazi
+2189,Site J,No formal Jewish education,Ashkenazi
+2190,Site C,Day school alum,Sephardi/Mizrahi
+2191,Site F,Day school alum,Mixed/Other
+2192,Site D,Day school alum,Sephardi/Mizrahi
+2193,Site E,Supplementary school,Ashkenazi
+2194,Site J,Day school alum,Ashkenazi
+2195,Site H,No formal Jewish education,Ashkenazi
+2196,Site B,No formal Jewish education,Ashkenazi
+2197,Site I,Jew by choice,Ashkenazi
+2198,Site J,Jew by choice,Ashkenazi
+2199,Site H,Supplementary school,Ashkenazi
+2200,Site A,No formal Jewish education,Mixed/Other
+2201,Site G,No formal Jewish education,Sephardi/Mizrahi
+2202,Site G,Day school alum,Ashkenazi
+2203,Site A,Supplementary school,Sephardi/Mizrahi
+2204,Site J,Day school alum,Ashkenazi
+2205,Site B,Day school alum,Ashkenazi
+2206,Site E,No formal Jewish education,Ashkenazi
+2207,Site D,Supplementary school,Ashkenazi
+2208,Site K,Supplementary school,Ashkenazi
+2209,Site L,Supplementary school,Ashkenazi
+2210,Site J,Day school alum,Sephardi/Mizrahi
+2211,Site E,Supplementary school,Ashkenazi
+2212,Site H,Supplementary school,Ashkenazi
+2213,Site H,Day school alum,Ashkenazi
+2214,Site E,No formal Jewish education,Mixed/Other
+2215,Site D,Jew by choice,Ashkenazi
+2216,Site B,Supplementary school,Sephardi/Mizrahi
+2217,Site F,Day school alum,Ashkenazi
+2218,Site H,Day school alum,Ashkenazi
+2219,Site I,Supplementary school,Mixed/Other
+2220,Site C,No formal Jewish education,Ashkenazi
+2221,Site H,Day school alum,Ashkenazi
+2222,Site K,Jew by choice,Ashkenazi
+2223,Site J,Supplementary school,Ashkenazi
+2224,Site K,Jew by choice,Sephardi/Mizrahi
+2225,Site J,Jew by choice,Mixed/Other
+2226,Site F,No formal Jewish education,Ashkenazi
+2227,Site L,Day school alum,Sephardi/Mizrahi
+2228,Site I,No formal Jewish education,Ashkenazi
+2229,Site F,Day school alum,Ashkenazi
+2230,Site I,Supplementary school,Ashkenazi
+2231,Site L,Supplementary school,Ashkenazi
+2232,Site E,Day school alum,Ashkenazi
+2233,Site A,Supplementary school,Ashkenazi
+2234,Site B,Day school alum,Ashkenazi
+2235,Site I,Jew by choice,Sephardi/Mizrahi
+2236,Site F,Day school alum,Ashkenazi
+2237,Site A,Day school alum,Ashkenazi
+2238,Site G,Supplementary school,Ashkenazi
+2239,Site K,No formal Jewish education,Mixed/Other
+2240,Site I,Jew by choice,Mixed/Other
+2241,Site L,Supplementary school,Sephardi/Mizrahi
+2242,Site I,Supplementary school,Ashkenazi
+2243,Site A,Day school alum,Ashkenazi
+2244,Site A,Jew by choice,Ashkenazi
+2245,Site J,Day school alum,Ashkenazi
+2246,Site L,Day school alum,Ashkenazi
+2247,Site G,Day school alum,Ashkenazi
+2248,Site C,No formal Jewish education,Ashkenazi
+2249,Site K,Day school alum,Mixed/Other
+2250,Site C,No formal Jewish education,Ashkenazi
+2251,Site J,No formal Jewish education,Ashkenazi
+2252,Site B,No formal Jewish education,Ashkenazi
+2253,Site F,Day school alum,Ashkenazi
+2254,Site F,No formal Jewish education,Ashkenazi
+2255,Site G,Jew by choice,Ashkenazi
+2256,Site L,No formal Jewish education,Ashkenazi
+2257,Site H,Day school alum,Ashkenazi
+2258,Site H,Day school alum,Ashkenazi
+2259,Site J,Supplementary school,Mixed/Other
+2260,Site F,Day school alum,Ashkenazi
+2261,Site I,Day school alum,Sephardi/Mizrahi
+2262,Site K,Day school alum,Ashkenazi
+2263,Site A,Supplementary school,Ashkenazi
+2264,Site L,No formal Jewish education,Ashkenazi
+2265,Site K,Day school alum,Ashkenazi
+2266,Site G,Day school alum,Ashkenazi
+2267,Site H,Day school alum,Ashkenazi
+2268,Site J,No formal Jewish education,Ashkenazi
+2269,Site H,Day school alum,Mixed/Other
+2270,Site L,Day school alum,Sephardi/Mizrahi
+2271,Site H,No formal Jewish education,Ashkenazi
+2272,Site A,No formal Jewish education,Ashkenazi
+2273,Site D,Day school alum,Ashkenazi
+2274,Site H,Day school alum,Ashkenazi
+2275,Site H,Jew by choice,Mixed/Other
+2276,Site I,Day school alum,Mixed/Other
+2277,Site I,No formal Jewish education,Ashkenazi
+2278,Site G,Supplementary school,Ashkenazi
+2279,Site B,No formal Jewish education,Ashkenazi
+2280,Site D,Day school alum,Sephardi/Mizrahi
+2281,Site G,Supplementary school,Ashkenazi
+2282,Site D,Day school alum,Sephardi/Mizrahi
+2283,Site F,No formal Jewish education,Sephardi/Mizrahi
+2284,Site K,Jew by choice,Ashkenazi
+2285,Site D,Supplementary school,Ashkenazi
+2286,Site K,Supplementary school,Ashkenazi
+2287,Site L,No formal Jewish education,Mixed/Other
+2288,Site B,No formal Jewish education,Sephardi/Mizrahi
+2289,Site K,No formal Jewish education,Ashkenazi
+2290,Site I,Day school alum,Ashkenazi
+2291,Site E,No formal Jewish education,Ashkenazi
+2292,Site I,Jew by choice,Mixed/Other
+2293,Site B,No formal Jewish education,Sephardi/Mizrahi
+2294,Site F,Day school alum,Sephardi/Mizrahi
+2295,Site E,Supplementary school,Ashkenazi
+2296,Site E,Supplementary school,Ashkenazi
+2297,Site J,Jew by choice,Sephardi/Mizrahi
+2298,Site D,Supplementary school,Ashkenazi
+2299,Site G,Supplementary school,Mixed/Other
+2300,Site I,Supplementary school,Ashkenazi
+2301,Site J,Day school alum,Sephardi/Mizrahi
+2302,Site F,Jew by choice,Sephardi/Mizrahi
+2303,Site J,No formal Jewish education,Mixed/Other
+2304,Site I,No formal Jewish education,Sephardi/Mizrahi
+2305,Site C,Supplementary school,Ashkenazi
+2306,Site I,Day school alum,Ashkenazi
+2307,Site E,No formal Jewish education,Ashkenazi
+2308,Site L,Day school alum,Ashkenazi
+2309,Site J,Day school alum,Ashkenazi
+2310,Site I,Supplementary school,Ashkenazi
+2311,Site I,Supplementary school,Ashkenazi
+2312,Site A,Supplementary school,Ashkenazi
+2313,Site J,Jew by choice,Ashkenazi
+2314,Site C,Supplementary school,Ashkenazi
+2315,Site J,No formal Jewish education,Ashkenazi
+2316,Site H,Day school alum,Ashkenazi
+2317,Site L,No formal Jewish education,Ashkenazi
+2318,Site A,Supplementary school,Sephardi/Mizrahi
+2319,Site H,Supplementary school,Ashkenazi
+2320,Site F,Supplementary school,Sephardi/Mizrahi
+2321,Site G,Supplementary school,Mixed/Other
+2322,Site D,Supplementary school,Ashkenazi
+2323,Site I,No formal Jewish education,Ashkenazi
+2324,Site C,Day school alum,Ashkenazi
+2325,Site B,Day school alum,Ashkenazi
+2326,Site A,No formal Jewish education,Ashkenazi
+2327,Site B,Supplementary school,Ashkenazi
+2328,Site A,Supplementary school,Mixed/Other
+2329,Site E,Jew by choice,Ashkenazi
+2330,Site C,Supplementary school,Sephardi/Mizrahi
+2331,Site I,No formal Jewish education,Ashkenazi
+2332,Site L,Day school alum,Mixed/Other
+2333,Site L,No formal Jewish education,Ashkenazi
+2334,Site D,No formal Jewish education,Ashkenazi
+2335,Site K,Supplementary school,Ashkenazi
+2336,Site L,Day school alum,Ashkenazi
+2337,Site H,Day school alum,Sephardi/Mizrahi
+2338,Site B,Supplementary school,Ashkenazi
+2339,Site A,Day school alum,Ashkenazi
+2340,Site H,Supplementary school,Ashkenazi
+2341,Site H,Supplementary school,Sephardi/Mizrahi
+2342,Site G,Jew by choice,Ashkenazi
+2343,Site H,Jew by choice,Sephardi/Mizrahi
+2344,Site H,Supplementary school,Sephardi/Mizrahi
+2345,Site E,Jew by choice,Sephardi/Mizrahi
+2346,Site K,Supplementary school,Ashkenazi
+2347,Site I,Supplementary school,Ashkenazi
+2348,Site E,Supplementary school,Ashkenazi
+2349,Site I,No formal Jewish education,Ashkenazi
+2350,Site H,Day school alum,Ashkenazi
+2351,Site D,Day school alum,Ashkenazi
+2352,Site C,No formal Jewish education,Ashkenazi
+2353,Site D,No formal Jewish education,Mixed/Other
+2354,Site J,Day school alum,Ashkenazi
+2355,Site B,Jew by choice,Ashkenazi
+2356,Site G,No formal Jewish education,Mixed/Other
+2357,Site L,Day school alum,Ashkenazi
+2358,Site A,No formal Jewish education,Mixed/Other
+2359,Site G,Day school alum,Ashkenazi
+2360,Site D,No formal Jewish education,Ashkenazi
+2361,Site K,Day school alum,Ashkenazi
+2362,Site B,Day school alum,Ashkenazi
+2363,Site H,Supplementary school,Ashkenazi
+2364,Site I,Supplementary school,Ashkenazi
+2365,Site B,Supplementary school,Ashkenazi
+2366,Site E,Supplementary school,Ashkenazi
+2367,Site B,No formal Jewish education,Ashkenazi
+2368,Site G,Supplementary school,Ashkenazi
+2369,Site A,Supplementary school,Mixed/Other
+2370,Site H,No formal Jewish education,Ashkenazi
+2371,Site D,No formal Jewish education,Ashkenazi
+2372,Site E,Jew by choice,Ashkenazi
+2373,Site J,Day school alum,Sephardi/Mizrahi
+2374,Site L,Jew by choice,Sephardi/Mizrahi
+2375,Site F,Day school alum,Ashkenazi
+2376,Site J,Day school alum,Ashkenazi
+2377,Site E,No formal Jewish education,Ashkenazi
+2378,Site H,Day school alum,Mixed/Other
+2379,Site E,No formal Jewish education,Mixed/Other
+2380,Site B,Supplementary school,Mixed/Other
+2381,Site K,Jew by choice,Ashkenazi
+2382,Site E,No formal Jewish education,Ashkenazi
+2383,Site E,Supplementary school,Ashkenazi
+2384,Site E,No formal Jewish education,Sephardi/Mizrahi
+2385,Site J,Day school alum,Ashkenazi
+2386,Site I,Supplementary school,Ashkenazi
+2387,Site C,No formal Jewish education,Ashkenazi
+2388,Site A,Supplementary school,Ashkenazi
+2389,Site H,Supplementary school,Ashkenazi
+2390,Site B,Day school alum,Ashkenazi
+2391,Site B,Supplementary school,Ashkenazi
+2392,Site J,No formal Jewish education,Ashkenazi
+2393,Site I,No formal Jewish education,Sephardi/Mizrahi
+2394,Site E,Day school alum,Sephardi/Mizrahi
+2395,Site I,Day school alum,Sephardi/Mizrahi
+2396,Site D,Supplementary school,Ashkenazi
+2397,Site F,Supplementary school,Ashkenazi
+2398,Site B,Jew by choice,Ashkenazi
+2399,Site J,No formal Jewish education,Ashkenazi
+2400,Site B,Day school alum,Mixed/Other

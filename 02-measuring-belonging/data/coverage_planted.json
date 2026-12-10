@@ -1,0 +1,18 @@
+{
+  "record_logit": {
+    "Day school alum": 1.6,
+    "Supplementary school": 0.6,
+    "No formal Jewish education": -0.9,
+    "Jew by choice": -1.1
+  },
+  "heritage_logit": {
+    "Ashkenazi": 0.0,
+    "Sephardi/Mizrahi": -0.4,
+    "Mixed/Other": -0.6
+  },
+  "gaming_site": "Site G",
+  "survey_sample": 0.3,
+  "response_rate_in_crm": 0.45,
+  "response_rate_not_in_crm": 0.33,
+  "consent_to_match": 0.75
+}
